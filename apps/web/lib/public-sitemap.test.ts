@@ -23,7 +23,7 @@ describe('public sitemap paths', () => {
 
   it('sets lastmod only when a guide, article, or store has a real date', () => {
     expect(lastModifiedForPath('/guides/rakuten-referral-bonus-how-it-works')).toBe('2026-11-13T18:00:00.000Z')
-    expect(lastModifiedForPath('/guides')).toBe('2026-11-13T18:00:00.000Z')
+    expect(lastModifiedForPath('/guides')).toBe('2026-11-29T17:00:00.000Z')
     expect(lastModifiedForPath('/guides/missing')).toBeUndefined()
     expect(lastModifiedForPath('/articles/chime-1000-two-friends')).toBe('2026-11-05T18:00:00.000Z')
     expect(lastModifiedForPath('/articles')).toBe('2026-11-05T18:00:00.000Z')
