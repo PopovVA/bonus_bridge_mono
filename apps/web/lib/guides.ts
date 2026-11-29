@@ -4,6 +4,11 @@
  */
 import { absoluteUrl } from '@/app/seo'
 import { rakutenReferralBonusGuide, topcashbackReferralGuide } from '@/lib/guide-entries'
+import {
+  bankSignupBonusGuide,
+  paidResearchStudiesGuide,
+  userInterviewsVsRespondentGuide
+} from '@/lib/guide-entries-side-income'
 import { FTC_AFFILIATE_DISCLOSURE } from '@/lib/site-disclaimers'
 
 export type GuideLink = {
@@ -612,7 +617,10 @@ export const guideList: Guide[] = [
       { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback sign-up bonuses work' }
     ],
     outbound: [{ href: 'https://www.joinhoney.com/ref/nwpz6sw', label: 'Join PayPal Honey' }]
-  }
+  },
+  paidResearchStudiesGuide,
+  userInterviewsVsRespondentGuide,
+  bankSignupBonusGuide
 ]
 
 const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
@@ -630,7 +638,8 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'how-cashback-signup-bonuses-work',
     'best-cashback-portals-2026'
   ],
-  finance: ['chime-referral-requirements', 'how-cashback-signup-bonuses-work']
+  finance: ['chime-referral-requirements', 'bank-account-sign-up-bonus', 'how-cashback-signup-bonuses-work'],
+  'side-income': ['how-to-get-paid-for-research-studies', 'user-interviews-vs-respondent']
 }
 
 const STORE_GUIDE_SLUGS: Record<string, string[]> = {
@@ -642,7 +651,9 @@ const STORE_GUIDE_SLUGS: Record<string, string[]> = {
   ],
   topcashback: ['topcashback-referral-program', 'rakuten-vs-topcashback', 'how-cashback-signup-bonuses-work'],
   honey: ['paypal-honey-referral-points', 'best-cashback-portals-2026', 'how-cashback-signup-bonuses-work'],
-  chime: ['chime-referral-requirements'],
+  chime: ['chime-referral-requirements', 'bank-account-sign-up-bonus'],
+  'user-interviews': ['user-interviews-vs-respondent', 'how-to-get-paid-for-research-studies'],
+  respondent: ['user-interviews-vs-respondent', 'how-to-get-paid-for-research-studies'],
   lyft: ['best-cashback-portals-2026']
 }
 

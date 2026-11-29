@@ -19,15 +19,33 @@ function sample(overrides: Partial<Guide> = {}): Guide {
 
 describe('guides', () => {
   it('publishes unique titles within the search-result limit', () => {
-    expect(guideList).toHaveLength(7)
+    expect(guideList).toHaveLength(10)
     const titles = guideList.map((guide) => guide.metaTitle)
-    expect(new Set(titles).size).toBe(7)
+    expect(new Set(titles).size).toBe(10)
     for (const guide of guideList) {
       expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
       expect(guide.h1.length).toBeGreaterThan(0)
     }
     expect(getGuideBySlug('missing-guide')).toBeUndefined()
     expect(assertGuideCatalog(guideList)).toBeUndefined()
+  })
+
+  it('publishes the side income and bank bonus guides with internal links', () => {
+    expect(guidesForCategory('side-income').map((guide) => guide.slug)).toEqual([
+      'how-to-get-paid-for-research-studies',
+      'user-interviews-vs-respondent'
+    ])
+    expect(guidesForStore('respondent').map((guide) => guide.slug)).toContain('user-interviews-vs-respondent')
+    expect(guidesForStore('user-interviews').map((guide) => guide.slug)).toContain('how-to-get-paid-for-research-studies')
+    expect(guidesForStore('chime').map((guide) => guide.slug)).toContain('bank-account-sign-up-bonus')
+    for (const slug of ['how-to-get-paid-for-research-studies', 'user-interviews-vs-respondent', 'bank-account-sign-up-bonus']) {
+      const guide = getGuideBySlug(slug)
+      expect(guide).toBeDefined()
+      const text = JSON.stringify(guide)
+      expect(text).not.toMatch(/[\u2013\u2014]/)
+      expect(text.toLowerCase()).not.toContain('public.com')
+      expect(guide?.faqs.at(-1)?.question).toBe('How does BonusBridge get paid?')
+    }
   })
 
   it('links categories and stores to the guides that match them', () => {

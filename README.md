@@ -70,7 +70,7 @@ CI still runs install, lint, test, and web build on Node 24.
 
 ## CI
 
-GitHub Actions: install, lint, test, web build.
+GitHub Actions: install, lint, test, web build. `indexnow.yml` submits the live sitemap to IndexNow after each push to `main` (see `apps/web/README.md`, SEO).
 
 ## Version notes
 
