@@ -854,16 +854,25 @@ html.lenis body {
     grid-area: guides;
     justify-self: end;
     align-items: center;
+    /* Never let the links push the page wider than the viewport. */
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
   }
 
-  .home-nav__articles-link,
-  .home-nav__promos-link {
-    grid-area: auto;
-    justify-self: auto;
+  .home-nav__cluster::-webkit-scrollbar {
+    display: none;
+  }
+
+  .home-nav .home-nav__articles-link,
+  .home-nav .home-nav__promos-link {
+    flex: none;
     padding: 0 10px;
   }
 
-  .home-nav__coupons-link {
+  /* Needs `.home-nav` in the selector to beat `.home-nav a { display: inline-flex }`. */
+  .home-nav .home-nav__coupons-link {
     display: none;
   }
 
@@ -1016,6 +1025,38 @@ html.lenis body {
 @keyframes drawer-in {
   from {
     transform: translateX(100%);
+  }
+}
+
+/* Phones: the links get their own row under the logo instead of colliding with it. */
+@media (max-width: 560px) {
+  .home-header-inner {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      'logo theme stores'
+      'guides guides guides'
+      'search search search';
+    gap: 8px;
+  }
+
+  .home-logo {
+    min-width: 0;
+  }
+
+  .home-nav__cluster {
+    justify-self: stretch;
+    gap: 4px;
+    margin: 0 -10px;
+  }
+
+  .home-nav .home-nav__coupons-link {
+    display: inline-flex;
+    flex: none;
+    padding: 0 10px;
+  }
+
+  .home-nav a {
+    min-height: 36px;
   }
 }
 
