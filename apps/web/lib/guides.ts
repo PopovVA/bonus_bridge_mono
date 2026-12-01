@@ -4,6 +4,7 @@
  */
 import { absoluteUrl } from '@/app/seo'
 import { rakutenReferralBonusGuide, topcashbackReferralGuide } from '@/lib/guide-entries'
+import { rakutenInStoreCashBackGuide } from '@/lib/guide-entries-rakuten-instore'
 import {
   bankSignupBonusGuide,
   paidResearchStudiesGuide,
@@ -167,6 +168,7 @@ export const guideList: Guide[] = [
     ],
     related: [
       { href: '/guides/rakuten-referral-bonus-how-it-works', label: 'Rakuten referral bonus: how it works' },
+      { href: '/guides/rakuten-in-store-cash-back', label: 'How Rakuten in-store cash back works' },
       { href: '/guides/topcashback-referral-program', label: 'TopCashback referral requirements' },
       { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback signup bonuses work' },
       { href: '/guides/best-cashback-portals-2026', label: 'Best US cashback portals for 2026' },
@@ -178,6 +180,7 @@ export const guideList: Guide[] = [
     ]
   },
   rakutenReferralBonusGuide,
+  rakutenInStoreCashBackGuide,
   {
     slug: 'how-cashback-signup-bonuses-work',
     metaTitle: 'How Cashback Sign-Up Bonuses Work | BonusBridge',
@@ -282,6 +285,7 @@ export const guideList: Guide[] = [
     ],
     related: [
       { href: '/guides/rakuten-referral-bonus-how-it-works', label: 'Rakuten referral bonus: how it works' },
+      { href: '/guides/rakuten-in-store-cash-back', label: 'How Rakuten in-store cash back works' },
       { href: '/guides/topcashback-referral-program', label: 'TopCashback referral requirements' },
       { href: '/guides/rakuten-vs-topcashback', label: 'Rakuten vs TopCashback' },
       { href: '/stores/rakuten', label: 'Rakuten' },
@@ -464,7 +468,10 @@ export const guideList: Guide[] = [
           'In-store Rakuten card offers, where you use one, follow Rakuten’s in-store instructions.',
           'Screenshot the rate before you pay.'
         ],
-        links: [{ href: '/guides/how-cashback-signup-bonuses-work', label: 'Why tracking fails' }]
+        links: [
+          { href: '/guides/how-cashback-signup-bonuses-work', label: 'Why tracking fails' },
+          { href: '/guides/rakuten-in-store-cash-back', label: 'How Rakuten in-store cash back works' }
+        ]
       },
       {
         id: 'not-portals',
@@ -516,6 +523,7 @@ export const guideList: Guide[] = [
     ],
     related: [
       { href: '/guides/rakuten-referral-bonus-how-it-works', label: 'Rakuten referral bonus: how it works' },
+      { href: '/guides/rakuten-in-store-cash-back', label: 'How Rakuten in-store cash back works' },
       { href: '/guides/topcashback-referral-program', label: 'TopCashback referral requirements' },
       { href: '/guides/rakuten-vs-topcashback', label: 'Rakuten vs TopCashback' },
       { href: '/categories/shopping', label: 'Shopping stores' },
@@ -625,6 +633,7 @@ export const guideList: Guide[] = [
 
 const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
   shopping: [
+    'rakuten-in-store-cash-back',
     'rakuten-referral-bonus-how-it-works',
     'rakuten-vs-topcashback',
     'topcashback-referral-program',
@@ -633,6 +642,7 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'best-cashback-portals-2026'
   ],
   electronics: [
+    'rakuten-in-store-cash-back',
     'rakuten-referral-bonus-how-it-works',
     'rakuten-vs-topcashback',
     'how-cashback-signup-bonuses-work',
@@ -644,6 +654,7 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
 
 const STORE_GUIDE_SLUGS: Record<string, string[]> = {
   rakuten: [
+    'rakuten-in-store-cash-back',
     'rakuten-referral-bonus-how-it-works',
     'rakuten-vs-topcashback',
     'how-cashback-signup-bonuses-work',
