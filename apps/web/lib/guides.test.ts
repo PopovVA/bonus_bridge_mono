@@ -19,9 +19,9 @@ function sample(overrides: Partial<Guide> = {}): Guide {
 
 describe('guides', () => {
   it('publishes unique titles within the search-result limit', () => {
-    expect(guideList).toHaveLength(10)
+    expect(guideList).toHaveLength(11)
     const titles = guideList.map((guide) => guide.metaTitle)
-    expect(new Set(titles).size).toBe(10)
+    expect(new Set(titles).size).toBe(11)
     for (const guide of guideList) {
       expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
       expect(guide.h1.length).toBeGreaterThan(0)
@@ -53,6 +53,9 @@ describe('guides', () => {
     expect(guidesForCategory('finance').map((guide) => guide.slug)).toContain('chime-referral-requirements')
     expect(guidesForCategory('travel')).toEqual([])
     expect(guidesForStore('rakuten').map((guide) => guide.slug)).toContain('rakuten-referral-bonus-how-it-works')
+    expect(guidesForStore('rakuten').map((guide) => guide.slug)).toContain('rakuten-in-store-cash-back')
+    expect(guidesForCategory('shopping').map((guide) => guide.slug)).toContain('rakuten-in-store-cash-back')
+    expect(guidesForCategory('electronics').map((guide) => guide.slug)).toContain('rakuten-in-store-cash-back')
     expect(guidesForStore('topcashback').map((guide) => guide.slug)).toContain('topcashback-referral-program')
     expect(guidesForStore('uber')).toEqual([])
     expect(definedGuides(['missing-guide', 'rakuten-vs-topcashback']).map((guide) => guide.slug)).toEqual([
@@ -74,6 +77,41 @@ describe('guides', () => {
     expect(withoutFaq['@graph'].map((node) => node['@type'])).toEqual(['BreadcrumbList', 'Article'])
     expect(getGuideBySlug('rakuten-referral-bonus-how-it-works')?.description).toContain('$50')
     expect(getGuideBySlug('topcashback-referral-program')?.description).toContain('$10')
+  })
+
+  it('publishes the Rakuten in-store guide in range, dated, and linked both ways', () => {
+    const guide = getGuideBySlug('rakuten-in-store-cash-back')
+    if (!guide) throw new Error('missing in-store guide')
+    const parts = [
+      guide.h1,
+      guide.description,
+      ...guide.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...section.bullets]),
+      guide.table.caption,
+      ...guide.table.columns,
+      ...guide.table.rows.flat(),
+      ...guide.faqs.flatMap((faq) => [faq.question, faq.answer])
+    ]
+    const words = parts.join(' ').split(/\s+/).filter(Boolean)
+    expect(words.length).toBeGreaterThanOrEqual(1200)
+    expect(words.length).toBeLessThanOrEqual(1500)
+    const text = JSON.stringify(guide)
+    expect(text).toContain('Checked Dec 1, 2026')
+    expect(text).not.toMatch(/[\u2013\u2014]/)
+    expect(text).not.toContain('--')
+    expect(guide.faqs.at(-1)?.question).toBe('How does BonusBridge get paid?')
+    expect(guide.related.map((link) => link.href)).toEqual(
+      expect.arrayContaining(['/stores/rakuten', '/categories/shopping', '/categories/electronics'])
+    )
+    for (const slug of [
+      'rakuten-vs-topcashback',
+      'rakuten-referral-bonus-how-it-works',
+      'how-cashback-signup-bonuses-work',
+      'best-cashback-portals-2026'
+    ]) {
+      expect(getGuideBySlug(slug)?.related.some((link) => link.href === '/guides/rakuten-in-store-cash-back')).toBe(
+        true
+      )
+    }
   })
 
   it('rejects an invalid guide catalog', () => {

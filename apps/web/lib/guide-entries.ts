@@ -178,6 +178,7 @@ export const rakutenReferralBonusGuide: Guide = {
   ],
   related: [
     { href: '/stores/rakuten', label: 'Rakuten on BonusBridge' },
+    { href: '/guides/rakuten-in-store-cash-back', label: 'How Rakuten in-store cash back works' },
     { href: '/guides/rakuten-vs-topcashback', label: 'Rakuten vs TopCashback' },
     { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback sign-up bonuses work' },
     { href: '/guides/best-cashback-portals-2026', label: 'Best cashback portals in the US for 2026' },
