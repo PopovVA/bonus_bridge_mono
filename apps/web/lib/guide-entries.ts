@@ -7,6 +7,7 @@ import { FTC_AFFILIATE_DISCLOSURE } from '@/lib/site-disclaimers'
 
 const CHECKED = '2026-11-13T18:00:00.000Z'
 const TCB_PUBLISHED = '2026-11-09T18:00:00.000Z'
+const DEC_4_2026 = '2026-12-04T18:00:00.000Z'
 
 export const rakutenReferralBonusGuide: Guide = {
   slug: 'rakuten-referral-bonus-how-it-works',
@@ -186,6 +187,213 @@ export const rakutenReferralBonusGuide: Guide = {
     { href: '/disclosures', label: 'Disclosures' }
   ],
   outbound: [{ href: 'https://www.rakuten.com/r/MVADIM7', label: 'Join Rakuten' }]
+}
+
+export const topcashbackMissingCashbackGuide: Guide = {
+  slug: 'topcashback-missing-cashback-claim',
+  metaTitle: 'TopCashback Missing Cashback Claim Guide | BonusBridge',
+  h1: 'How to file a TopCashback missing cashback claim',
+  description:
+    'TopCashback missing cashback claim process: when to file, what to include, the 100-day window, timing, and common reasons purchases do not track.',
+  publishedAt: DEC_4_2026,
+  updatedAt: DEC_4_2026,
+  sections: [
+    {
+      id: 'when-to-file',
+      heading: 'When to file a missing cashback claim',
+      paragraphs: [
+        'TopCashback says transactions can take up to seven days to appear on your Earnings page. If it has been longer than that and you clicked through TopCashback just before making your purchase, you can file a Missing Cash Back Claim. This guide explains the official claim process, checked on TopCashback help pages Dec 4, 2026.',
+        'Wait the full seven days before filing. Claims submitted too early may be rejected because the merchant has not yet reported the transaction. Some purchases, especially travel and large orders, can take longer than a week to show as pending.',
+        'If your Cash Back shows as pending or confirmed, do not file a missing claim. Those statuses mean the transaction tracked correctly. File only when the purchase does not appear at all after seven days, or when Cash Back was declined and you believe it should have tracked.',
+        'TopCashback\'s help center says you should double-check that you clicked through TopCashback.com just before making your purchase, and that no other coupons or promotions were used that TopCashback has not approved. If everything looks correct and it still is not showing, then submit the claim.'
+      ],
+      bullets: [
+        'Wait at least seven days before filing.',
+        'File only when the purchase does not show on your Earnings page.',
+        'Pending or confirmed transactions do not need a claim.',
+        'Check that you followed the click-through and coupon rules first.'
+      ],
+      links: [
+        {
+          href: 'https://www.topcashback.com/help/transaction-not-showing/',
+          label: 'Why is my transaction not showing on my Earnings page?'
+        },
+        { href: 'https://www.topcashback.com/help/cash-back-missing/', label: 'Why is my Cash Back missing?' },
+        { href: '/guides/how-cashback-signup-bonuses-work', label: 'Why tracking fails' }
+      ]
+    },
+    {
+      id: 'what-to-include',
+      heading: 'What to include in your claim',
+      paragraphs: [
+        'TopCashback\'s help center says that after you submit a Missing Cash Back Claim, their team reviews it to ensure all necessary information is included. The site does not publish a detailed checklist, but the more evidence you provide, the faster the investigation can proceed.',
+        'At a minimum, include the purchase date, the retailer name, the order number, and the order total. Attach a receipt or order confirmation email if you have one. Some claims also benefit from noting the exact time you clicked through TopCashback, especially if you can show that you were logged in and that no other extensions or tools were active.',
+        'If you used a coupon code, state whether it came from TopCashback or from another site. Codes that TopCashback did not list are a common reason for a declined claim. If you disabled your ad blocker, made the purchase in the same browser tab that TopCashback opened, and did not visit another cashback site in between, mention those steps too.',
+        'Keep the confirmation email and any screenshots until the claim is resolved. If the claim is paid, you may receive a lower amount than expected because the merchant may have reported a lower commission. TopCashback says you can query this with them if that happens.'
+      ],
+      bullets: [
+        'Purchase date, retailer, order number, and order total.',
+        'Receipt or order confirmation email.',
+        'Whether you used a coupon code, and where it came from.',
+        'Note if you followed all click-through rules.'
+      ],
+      links: [
+        {
+          href: 'https://www.topcashback.com/help/missing-cash-back-claim/',
+          label: 'What happens after I submit a Missing Cash Back Claim?'
+        },
+        { href: 'https://www.topcashback.com/terms/', label: 'TopCashback Terms and Conditions' }
+      ]
+    },
+    {
+      id: 'timing',
+      heading: 'How long the claim takes',
+      paragraphs: [
+        'TopCashback\'s help center says the claim investigation process can take two to three months. The delay is because TopCashback submits your claim to the retailer\'s affiliate network, and they rely on the retailer to verify the transaction. TopCashback will keep you updated on any progress through the claim ticket.',
+        'That two to three month window is not a guarantee. Some claims resolve faster if the retailer confirms quickly. Others can take longer, especially if the retailer is slow to respond or if the affiliate network needs additional information. User reviews on TopCashback\'s site mention waits of around 90 days for some claims.',
+        'If a merchant still has not paid a manual cashback claim after six months, TopCashback reserves the right to close the inquiry claim. At that point, you may need to contact support directly to see if any further action is possible.',
+        'Once a claim is approved, the Cash Back will not become available until the retailer\'s validation period passes. That is the same confirmation window that applies to any tracked purchase, typically weeks or months depending on the merchant.'
+      ],
+      bullets: [
+        'Investigation: typically two to three months.',
+        'Approval does not mean instant payout. The Cash Back still waits for retailer confirmation.',
+        'Claims over six months old may be closed by TopCashback.',
+        'User reports suggest 90 days is common for many claims.'
+      ],
+      links: [
+        {
+          href: 'https://www.topcashback.com/help/missing-cash-back-claim/',
+          label: 'What happens after I submit a Missing Cash Back Claim?'
+        },
+        { href: 'https://www.topcashback.com/help/cash-back-statuses/', label: 'Cash Back statuses' }
+      ]
+    },
+    {
+      id: 'over-100-days',
+      heading: 'The 100-day rule',
+      paragraphs: [
+        'TopCashback\'s help center says that sometimes they cannot review claims for purchases made more than 100 days ago due to rules set by retailers. That 100-day window is not a TopCashback policy. It comes from the merchant or the affiliate network.',
+        'If your purchase is over 100 days old, you can still contact TopCashback, as they may be able to make exceptions based on the retailer\'s policies. If your Cash Back was recently declined and the purchase is over 100 days old, send them the details and they will see if they can assist with your claim.',
+        'The 100-day clock starts on the purchase date, not the date you file the claim. If a merchant takes three weeks to report a transaction and you wait the full seven days before filing, you have used about a month of that window before the claim even begins. File promptly after the seven-day wait to preserve your options.',
+        'Some merchants may have shorter or longer windows. The 100-day figure is a common threshold mentioned in TopCashback\'s help, but each retailer\'s affiliate agreement controls what they will accept.'
+      ],
+      bullets: [
+        'The 100-day rule is set by retailers, not by TopCashback.',
+        'File promptly after seven days to stay inside the window.',
+        'Exceptions may be possible. Contact TopCashback even if the purchase is older.',
+        'The clock starts on the purchase date, not the claim date.'
+      ],
+      links: [
+        {
+          href: 'https://www.topcashback.com/help/over-100-days-claim/',
+          label: 'Can I still submit a claim if my purchase is over 100 days old?'
+        },
+        { href: '/guides/topcashback-referral-program', label: 'TopCashback referral program explained' }
+      ]
+    },
+    {
+      id: 'common-reasons',
+      heading: 'Common reasons purchases do not track',
+      paragraphs: [
+        'TopCashback lists several common reasons why a purchase did not track. The most frequent is using a coupon code that was not listed on TopCashback and therefore not combinable with Cash Back. If you copied a code from another site or found it on a forum, the merchant may have treated it as a different affiliate\'s referral.',
+        'Using an ad-blocker is another common cause. Ad-blockers need to be disabled in order for TopCashback to track your purchase. Some privacy browser extensions also block tracking cookies, which breaks the click ID that TopCashback uses to credit your account.',
+        'Making a purchase in a different tab, instead of the one TopCashback opened for you after clicking through to the retailer, is listed as a reason. The tracking tag is attached to the specific browser tab that opens when you click Continue on TopCashback. If you search for the retailer in a new tab or type the URL directly, that tag is not carried over.',
+        'Using another cashback or coupon website is also listed. TopCashback must be the last site you clicked on before making your purchase. If you visit Rakuten, Honey, or another portal after clicking through TopCashback, the later click replaces the TopCashback tag. Some users also report that enough time has not passed for the transaction to be reported, as it can sometimes take a week or longer.',
+        'TopCashback\'s terms say that clicking through via a sponsored advert on their website, rather than the main Continue or Continue to Merchant buttons, will not earn commission or Cash Back. Certain repeat purchases also may not qualify, and purchases must be for genuine reasons. Bulk buying or reselling can cause a merchant to decline the commission.'
+      ],
+      bullets: [
+        'Unapproved coupon codes from other sites.',
+        'Ad-blockers or privacy extensions blocking the tracking tag.',
+        'Opening the retailer in a different tab instead of the one TopCashback opened.',
+        'Visiting another cashback site after TopCashback.',
+        'Clicking a sponsored advert instead of the main Continue button.'
+      ],
+      links: [
+        { href: 'https://www.topcashback.com/help/cash-back-missing/', label: 'Why is my Cash Back missing?' },
+        { href: 'https://www.topcashback.com/terms/', label: 'TopCashback Terms and Conditions' },
+        { href: '/guides/how-cashback-signup-bonuses-work', label: 'Pending versus payable Cash Back' }
+      ]
+    },
+    {
+      id: 'after-approval',
+      heading: 'What happens after a claim is approved',
+      paragraphs: [
+        'If TopCashback approves your claim, the Cash Back will be credited to your account. It will not become available immediately. The amount must still go through the retailer\'s validation period, the same as any tracked purchase. That period is typically weeks or months, depending on the merchant\'s return window and affiliate reporting cycle.',
+        'User reviews mention that claims typically take around 90 days to be reviewed, and that once approved, Cash Back will become payable after the retailer\'s validation period. If you have any questions about your claim or payout timeline, TopCashback says to reach out to them at uscustomercare@topcashback.com.',
+        'You may receive a lower amount than expected if the merchant reported lower commission than the rate TopCashback advertised. By default, your applicable transactions will be credited in line with the commission reported by the retailer, which may be more or less than the advertised rate. TopCashback says you can query this with them if the amount is not what you expected.',
+        'If the claim is declined, the decision of TopCashback, the retailer, or the retailer\'s tracking agent is final. TopCashback\'s terms say they will endeavor to recover non-payments from the retailer, but the decision is final. If a merchant still has not paid after six months, they reserve the right to close the claim.'
+      ],
+      bullets: [
+        'Approved claims still wait for the retailer\'s validation period.',
+        'The payout amount may be lower than the advertised rate.',
+        'Contact uscustomercare@topcashback.com with questions.',
+        'Declined claims are final. TopCashback reserves the right to close claims after six months.'
+      ],
+      links: [
+        { href: 'https://www.topcashback.com/help/cash-back-statuses/', label: 'When will I get my Cash Back?' },
+        { href: 'https://www.topcashback.com/help/receive-cash-back/', label: 'How do I receive my Cash Back?' },
+        { href: '/stores/topcashback', label: 'TopCashback on BonusBridge' }
+      ]
+    }
+  ],
+  table: {
+    caption: 'TopCashback missing cashback claim at a glance',
+    columns: ['Step', 'What official pages said on Dec 4, 2026'],
+    rows: [
+      ['Wait', 'Transactions can take up to seven days to appear. File only after that wait.'],
+      ['File the claim', 'Log in and submit a Missing Cash Back Claim with purchase details and receipt.'],
+      [
+        'Investigation',
+        'TopCashback submits the claim to the retailer\'s affiliate network. Can take two to three months.'
+      ],
+      [
+        'Approval',
+        'If approved, Cash Back is credited but still waits for the retailer\'s validation period before becoming available.'
+      ],
+      ['100-day rule', 'Some retailers will not review claims for purchases over 100 days old. File promptly.'],
+      ['Declined', 'The decision is final. TopCashback may close claims after six months if the merchant does not pay.']
+    ]
+  },
+  faqs: [
+    {
+      question: 'How long should I wait before filing a TopCashback missing cashback claim?',
+      answer:
+        'TopCashback says transactions can take up to seven days to appear. File a Missing Cash Back Claim only if it has been longer than that and the purchase does not show on your Earnings page. Checked Dec 4, 2026.'
+    },
+    {
+      question: 'How long does a TopCashback missing cashback claim take?',
+      answer:
+        'TopCashback\'s help center says the investigation process can take two to three months because they rely on the retailer to verify the transaction. User reviews mention waits of around 90 days. After approval, the Cash Back still waits for the retailer\'s validation period. Checked Dec 4, 2026.'
+    },
+    {
+      question: 'Can I file a claim if my purchase is over 100 days old?',
+      answer:
+        'Sometimes TopCashback cannot review claims for purchases made more than 100 days ago due to rules set by retailers. You can still contact them, as they may be able to make exceptions based on the retailer\'s policies. Checked Dec 4, 2026.'
+    },
+    {
+      question: 'Why did my TopCashback purchase not track?',
+      answer:
+        'Common reasons include using an unapproved coupon code from another site, having an ad-blocker enabled, making the purchase in a different tab, or visiting another cashback site after TopCashback. The tracking tag must be active and TopCashback must be the last site you clicked on. Checked Dec 4, 2026.'
+    },
+    {
+      question: 'What if my claim is declined?',
+      answer:
+        'The decision of TopCashback, the retailer, or the retailer\'s tracking agent is final. TopCashback reserves the right to close claims after six months if the merchant does not pay. Checked Dec 4, 2026.'
+    },
+    {
+      question: 'How does BonusBridge get paid?',
+      answer: FTC_AFFILIATE_DISCLOSURE
+    }
+  ],
+  related: [
+    { href: '/stores/topcashback', label: 'TopCashback on BonusBridge' },
+    { href: '/guides/topcashback-referral-program', label: 'TopCashback referral program explained' },
+    { href: '/guides/rakuten-vs-topcashback', label: 'Rakuten vs TopCashback' },
+    { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback sign-up bonuses work' },
+    { href: '/guides/best-cashback-portals-2026', label: 'Best cashback portals in the US for 2026' },
+    { href: '/categories/shopping', label: 'Shopping category' }
+  ],
+  outbound: [{ href: 'https://www.topcashback.com/ref/member344836925437', label: 'Join TopCashback' }]
 }
 
 export const topcashbackReferralGuide: Guide = {
