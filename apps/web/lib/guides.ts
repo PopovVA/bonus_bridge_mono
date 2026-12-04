@@ -3,7 +3,7 @@
  * no fixed Rakuten dollar guarantee, no Lyft dollar amount, Chime capped at 10/year.
  */
 import { absoluteUrl } from '@/app/seo'
-import { rakutenReferralBonusGuide, topcashbackReferralGuide } from '@/lib/guide-entries'
+import { rakutenReferralBonusGuide, topcashbackMissingCashbackGuide, topcashbackReferralGuide } from '@/lib/guide-entries'
 import { rakutenInStoreCashBackGuide } from '@/lib/guide-entries-rakuten-instore'
 import {
   bankSignupBonusGuide,
@@ -536,6 +536,7 @@ export const guideList: Guide[] = [
     ]
   },
   topcashbackReferralGuide,
+  topcashbackMissingCashbackGuide,
   {
     slug: 'paypal-honey-referral-points',
     metaTitle: 'PayPal Honey Referral Points Explained | BonusBridge',
@@ -637,6 +638,7 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'rakuten-referral-bonus-how-it-works',
     'rakuten-vs-topcashback',
     'topcashback-referral-program',
+    'topcashback-missing-cashback-claim',
     'paypal-honey-referral-points',
     'how-cashback-signup-bonuses-work',
     'best-cashback-portals-2026'
@@ -645,6 +647,7 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'rakuten-in-store-cash-back',
     'rakuten-referral-bonus-how-it-works',
     'rakuten-vs-topcashback',
+    'topcashback-missing-cashback-claim',
     'how-cashback-signup-bonuses-work',
     'best-cashback-portals-2026'
   ],
@@ -660,7 +663,7 @@ const STORE_GUIDE_SLUGS: Record<string, string[]> = {
     'how-cashback-signup-bonuses-work',
     'best-cashback-portals-2026'
   ],
-  topcashback: ['topcashback-referral-program', 'rakuten-vs-topcashback', 'how-cashback-signup-bonuses-work'],
+  topcashback: ['topcashback-referral-program', 'topcashback-missing-cashback-claim', 'rakuten-vs-topcashback', 'how-cashback-signup-bonuses-work'],
   honey: ['paypal-honey-referral-points', 'best-cashback-portals-2026', 'how-cashback-signup-bonuses-work'],
   chime: ['chime-referral-requirements', 'bank-account-sign-up-bonus'],
   'user-interviews': ['user-interviews-vs-respondent', 'how-to-get-paid-for-research-studies'],

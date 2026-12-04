@@ -19,9 +19,9 @@ function sample(overrides: Partial<Guide> = {}): Guide {
 
 describe('guides', () => {
   it('publishes unique titles within the search-result limit', () => {
-    expect(guideList).toHaveLength(11)
+    expect(guideList).toHaveLength(12)
     const titles = guideList.map((guide) => guide.metaTitle)
-    expect(new Set(titles).size).toBe(11)
+    expect(new Set(titles).size).toBe(12)
     for (const guide of guideList) {
       expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
       expect(guide.h1.length).toBeGreaterThan(0)
