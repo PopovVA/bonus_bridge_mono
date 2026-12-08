@@ -10,6 +10,7 @@ import {
   paidResearchStudiesGuide,
   userInterviewsVsRespondentGuide
 } from '@/lib/guide-entries-side-income'
+import { tremendousRedemptionGuide } from '@/lib/guide-entries-tremendous'
 import { FTC_AFFILIATE_DISCLOSURE } from '@/lib/site-disclaimers'
 
 export type GuideLink = {
@@ -629,7 +630,8 @@ export const guideList: Guide[] = [
   },
   paidResearchStudiesGuide,
   userInterviewsVsRespondentGuide,
-  bankSignupBonusGuide
+  bankSignupBonusGuide,
+  tremendousRedemptionGuide
 ]
 
 const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
@@ -652,7 +654,11 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'best-cashback-portals-2026'
   ],
   finance: ['chime-referral-requirements', 'bank-account-sign-up-bonus', 'how-cashback-signup-bonuses-work'],
-  'side-income': ['how-to-get-paid-for-research-studies', 'user-interviews-vs-respondent']
+  'side-income': [
+    'how-to-get-paid-for-research-studies',
+    'user-interviews-vs-respondent',
+    'how-to-redeem-tremendous-gift-card'
+  ]
 }
 
 const STORE_GUIDE_SLUGS: Record<string, string[]> = {
@@ -666,8 +672,16 @@ const STORE_GUIDE_SLUGS: Record<string, string[]> = {
   topcashback: ['topcashback-referral-program', 'topcashback-missing-cashback-claim', 'rakuten-vs-topcashback', 'how-cashback-signup-bonuses-work'],
   honey: ['paypal-honey-referral-points', 'best-cashback-portals-2026', 'how-cashback-signup-bonuses-work'],
   chime: ['chime-referral-requirements', 'bank-account-sign-up-bonus'],
-  'user-interviews': ['user-interviews-vs-respondent', 'how-to-get-paid-for-research-studies'],
-  respondent: ['user-interviews-vs-respondent', 'how-to-get-paid-for-research-studies'],
+  'user-interviews': [
+    'user-interviews-vs-respondent',
+    'how-to-get-paid-for-research-studies',
+    'how-to-redeem-tremendous-gift-card'
+  ],
+  respondent: [
+    'user-interviews-vs-respondent',
+    'how-to-get-paid-for-research-studies',
+    'how-to-redeem-tremendous-gift-card'
+  ],
   lyft: ['best-cashback-portals-2026']
 }
 
