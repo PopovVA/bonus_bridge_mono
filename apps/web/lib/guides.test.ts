@@ -19,9 +19,9 @@ function sample(overrides: Partial<Guide> = {}): Guide {
 
 describe('guides', () => {
   it('publishes unique titles within the search-result limit', () => {
-    expect(guideList).toHaveLength(12)
+    expect(guideList).toHaveLength(13)
     const titles = guideList.map((guide) => guide.metaTitle)
-    expect(new Set(titles).size).toBe(12)
+    expect(new Set(titles).size).toBe(13)
     for (const guide of guideList) {
       expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
       expect(guide.h1.length).toBeGreaterThan(0)
@@ -33,7 +33,8 @@ describe('guides', () => {
   it('publishes the side income and bank bonus guides with internal links', () => {
     expect(guidesForCategory('side-income').map((guide) => guide.slug)).toEqual([
       'how-to-get-paid-for-research-studies',
-      'user-interviews-vs-respondent'
+      'user-interviews-vs-respondent',
+      'how-to-redeem-tremendous-gift-card'
     ])
     expect(guidesForStore('respondent').map((guide) => guide.slug)).toContain('user-interviews-vs-respondent')
     expect(guidesForStore('user-interviews').map((guide) => guide.slug)).toContain('how-to-get-paid-for-research-studies')
