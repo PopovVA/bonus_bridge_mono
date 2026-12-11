@@ -11,6 +11,7 @@ import {
   userInterviewsVsRespondentGuide
 } from '@/lib/guide-entries-side-income'
 import { tremendousRedemptionGuide } from '@/lib/guide-entries-tremendous'
+import { userInterviewsReferralGuide } from '@/lib/guide-entries-user-interviews'
 import { FTC_AFFILIATE_DISCLOSURE } from '@/lib/site-disclaimers'
 
 export type GuideLink = {
@@ -629,6 +630,7 @@ export const guideList: Guide[] = [
     outbound: [{ href: 'https://www.joinhoney.com/ref/nwpz6sw', label: 'Join PayPal Honey' }]
   },
   paidResearchStudiesGuide,
+  userInterviewsReferralGuide,
   userInterviewsVsRespondentGuide,
   bankSignupBonusGuide,
   tremendousRedemptionGuide
@@ -655,6 +657,7 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
   ],
   finance: ['chime-referral-requirements', 'bank-account-sign-up-bonus', 'how-cashback-signup-bonuses-work'],
   'side-income': [
+    'user-interviews-referral-bonus',
     'how-to-get-paid-for-research-studies',
     'user-interviews-vs-respondent',
     'how-to-redeem-tremendous-gift-card'
@@ -673,6 +676,7 @@ const STORE_GUIDE_SLUGS: Record<string, string[]> = {
   honey: ['paypal-honey-referral-points', 'best-cashback-portals-2026', 'how-cashback-signup-bonuses-work'],
   chime: ['chime-referral-requirements', 'bank-account-sign-up-bonus'],
   'user-interviews': [
+    'user-interviews-referral-bonus',
     'user-interviews-vs-respondent',
     'how-to-get-paid-for-research-studies',
     'how-to-redeem-tremendous-gift-card'

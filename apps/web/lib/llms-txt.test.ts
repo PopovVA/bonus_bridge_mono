@@ -13,6 +13,7 @@ describe('llms.txt', () => {
     expect(text).toContain('https://bonusbridge.io/guides/chime-referral-requirements')
     expect(text).toContain('https://bonusbridge.io/guides/rakuten-referral-bonus-how-it-works')
     expect(text).toContain('https://bonusbridge.io/guides/rakuten-in-store-cash-back')
+    expect(text).toContain('https://bonusbridge.io/guides/user-interviews-referral-bonus')
     expect(text).toContain('https://bonusbridge.io/stores/user-interviews')
     expect(text).toContain('https://bonusbridge.io/stores/respondent')
     expect(text).toContain('https://bonusbridge.io/llms-full.txt')
