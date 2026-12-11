@@ -52,6 +52,7 @@ export const paidResearchStudiesGuide: Guide = {
       ],
       links: [
         { href: '/categories/side-income', label: 'Side income programs on BonusBridge' },
+        { href: '/guides/user-interviews-referral-bonus', label: 'User Interviews referral bonus' },
         { href: '/guides/user-interviews-vs-respondent', label: 'User Interviews vs Respondent' }
       ]
     },
@@ -179,6 +180,7 @@ export const paidResearchStudiesGuide: Guide = {
     }
   ],
   related: [
+    { href: '/guides/user-interviews-referral-bonus', label: 'User Interviews referral bonus' },
     { href: '/guides/user-interviews-vs-respondent', label: 'User Interviews vs Respondent' },
     { href: '/categories/side-income', label: 'Side income programs' },
     { href: '/guides/how-cashback-signup-bonuses-work', label: 'How sign-up bonuses work' }
@@ -249,6 +251,7 @@ export const userInterviewsVsRespondentGuide: Guide = {
       ],
       links: [
         { href: UI_REFERRAL_HELP, label: 'User Interviews referral program' },
+        { href: '/guides/user-interviews-referral-bonus', label: 'User Interviews referral bonus' },
         { href: RESPONDENT_REFERRAL_HELP, label: 'Respondent referral policy' }
       ]
     },
@@ -312,6 +315,7 @@ export const userInterviewsVsRespondentGuide: Guide = {
     }
   ],
   related: [
+    { href: '/guides/user-interviews-referral-bonus', label: 'User Interviews referral bonus' },
     { href: '/guides/how-to-get-paid-for-research-studies', label: 'How to get paid for research studies' },
     { href: '/stores/user-interviews', label: 'User Interviews store page' },
     { href: '/stores/respondent', label: 'Respondent store page' }

@@ -199,6 +199,7 @@ export const tremendousRedemptionGuide: Guide = {
   ],
   related: [
     { href: '/guides/how-to-get-paid-for-research-studies', label: 'How to get paid for research studies' },
+    { href: '/guides/user-interviews-referral-bonus', label: 'User Interviews referral bonus' },
     { href: '/guides/user-interviews-vs-respondent', label: 'User Interviews vs Respondent' },
     { href: '/stores/user-interviews', label: 'User Interviews on BonusBridge' },
     { href: '/stores/respondent', label: 'Respondent on BonusBridge' },
