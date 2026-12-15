@@ -19,9 +19,9 @@ function sample(overrides: Partial<Guide> = {}): Guide {
 
 describe('guides', () => {
   it('publishes unique titles within the search-result limit', () => {
-    expect(guideList).toHaveLength(14)
+    expect(guideList).toHaveLength(15)
     const titles = guideList.map((guide) => guide.metaTitle)
-    expect(new Set(titles).size).toBe(14)
+    expect(new Set(titles).size).toBe(15)
     for (const guide of guideList) {
       expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
       expect(guide.h1.length).toBeGreaterThan(0)
@@ -33,10 +33,12 @@ describe('guides', () => {
   it('publishes the side income and bank bonus guides with internal links', () => {
     expect(guidesForCategory('side-income').map((guide) => guide.slug)).toEqual([
       'user-interviews-referral-bonus',
+      'respondent-referral-program',
       'how-to-get-paid-for-research-studies',
       'user-interviews-vs-respondent',
       'how-to-redeem-tremendous-gift-card'
     ])
+    expect(guidesForStore('respondent').map((guide) => guide.slug)).toContain('respondent-referral-program')
     expect(guidesForStore('respondent').map((guide) => guide.slug)).toContain('user-interviews-vs-respondent')
     expect(guidesForStore('user-interviews').map((guide) => guide.slug)).toContain('user-interviews-referral-bonus')
     expect(guidesForStore('user-interviews').map((guide) => guide.slug)).toContain('how-to-get-paid-for-research-studies')
@@ -156,6 +158,60 @@ describe('guides', () => {
       const related = getGuideBySlug(slug)
       const linked = JSON.stringify(related).includes('/guides/user-interviews-referral-bonus')
       expect(linked).toBe(true)
+    }
+  })
+
+  it('publishes the Respondent referral guide in range, dated, and linked both ways', () => {
+    const guide = getGuideBySlug('respondent-referral-program')
+    if (!guide) throw new Error('missing respondent referral guide')
+    const parts = [
+      guide.h1,
+      guide.description,
+      ...guide.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...section.bullets]),
+      guide.table.caption,
+      ...guide.table.columns,
+      ...guide.table.rows.flat(),
+      ...guide.faqs.flatMap((faq) => [faq.question, faq.answer])
+    ]
+    const words = parts.join(' ').split(/\s+/).filter(Boolean)
+    expect(words.length).toBeGreaterThanOrEqual(1200)
+    expect(words.length).toBeLessThanOrEqual(1500)
+    const text = JSON.stringify(guide)
+    expect(text).toContain('Checked December 15, 2026')
+    expect(text).toContain('$20')
+    expect(text).toContain('$50')
+    expect(text).toContain('$75')
+    expect(text).not.toMatch(/[\u2013\u2014]/)
+    expect(text).not.toContain('--')
+    expect(text.toLowerCase()).not.toContain('public.com')
+    expect(text.toLowerCase()).not.toContain('sofi')
+    expect(text.toLowerCase()).not.toContain('coinbase')
+    expect(text.toLowerCase()).not.toContain('lyft')
+    expect(guide.faqs.at(-1)?.question).toBe('How does BonusBridge get paid?')
+    expect(guide.faqs.at(-1)?.answer.toLowerCase()).toContain('referral')
+    expect(guide.related.map((link) => link.href)).toEqual(
+      expect.arrayContaining(['/stores/respondent', '/categories/side-income'])
+    )
+    expect(guide.description.length).toBeGreaterThanOrEqual(40)
+    expect(guide.description.length).toBeLessThanOrEqual(170)
+    expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
+    const outboundHosts = guide.outbound.map((link) => new URL(link.href).hostname)
+    expect(outboundHosts).toEqual(['app.respondent.io'])
+    for (const section of guide.sections) {
+      for (const link of section.links) {
+        if (link.href.startsWith('/')) continue
+        const host = new URL(link.href).hostname
+        expect(host === 'help.respondent.io' || host === 'www.respondent.io').toBe(true)
+      }
+    }
+    for (const slug of [
+      'how-to-get-paid-for-research-studies',
+      'user-interviews-vs-respondent',
+      'user-interviews-referral-bonus',
+      'how-to-redeem-tremendous-gift-card'
+    ]) {
+      const related = getGuideBySlug(slug)
+      expect(JSON.stringify(related)).toContain('/guides/respondent-referral-program')
     }
   })
 

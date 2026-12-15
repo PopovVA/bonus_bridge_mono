@@ -203,6 +203,7 @@ export const tremendousRedemptionGuide: Guide = {
     { href: '/guides/user-interviews-vs-respondent', label: 'User Interviews vs Respondent' },
     { href: '/stores/user-interviews', label: 'User Interviews on BonusBridge' },
     { href: '/stores/respondent', label: 'Respondent on BonusBridge' },
+    { href: '/guides/respondent-referral-program', label: 'Respondent referral program' },
     { href: '/categories/side-income', label: 'Side income programs' }
   ],
   outbound: [
