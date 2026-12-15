@@ -202,6 +202,7 @@ export const userInterviewsReferralGuide: Guide = {
     { href: '/stores/user-interviews', label: 'User Interviews store page' },
     { href: '/categories/side-income', label: 'Side income programs' },
     { href: '/guides/user-interviews-vs-respondent', label: 'User Interviews vs Respondent' },
+    { href: '/guides/respondent-referral-program', label: 'Respondent referral program' },
     { href: '/guides/how-to-get-paid-for-research-studies', label: 'How to get paid for research studies' },
     { href: '/guides/how-to-redeem-tremendous-gift-card', label: 'How to redeem a Tremendous gift card' }
   ],

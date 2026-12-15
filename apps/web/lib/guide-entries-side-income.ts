@@ -130,6 +130,7 @@ export const paidResearchStudiesGuide: Guide = {
       heading: 'Referral bonuses on research panels',
       paragraphs: [
         'Both panels also pay for referrals. The User Interviews community referral pays $10 to you and $10 to your friend after the friend is selected for and completes a first study. Respondent pays the referrer $20 once a brand new user earns $75 or more from completed studies and the payment shows as PAID. The full rules are in our comparison guide.',
+        'Those Respondent help-center figures were checked Nov 29, 2026. On December 15, 2026 the public refer-friends page and the help center did not show the same signup amount. The later check is in the Respondent referral guide.',
         'BonusBridge links to both programs with our own referral links. See the disclosure at the top of this page.'
       ],
       bullets: [
@@ -138,7 +139,8 @@ export const paidResearchStudiesGuide: Guide = {
       ],
       links: [
         { href: '/stores/user-interviews', label: 'User Interviews on BonusBridge' },
-        { href: '/stores/respondent', label: 'Respondent on BonusBridge' }
+        { href: '/stores/respondent', label: 'Respondent on BonusBridge' },
+        { href: '/guides/respondent-referral-program', label: 'Respondent referral program' }
       ]
     }
   ],
@@ -181,6 +183,7 @@ export const paidResearchStudiesGuide: Guide = {
   ],
   related: [
     { href: '/guides/user-interviews-referral-bonus', label: 'User Interviews referral bonus' },
+    { href: '/guides/respondent-referral-program', label: 'Respondent referral program' },
     { href: '/guides/user-interviews-vs-respondent', label: 'User Interviews vs Respondent' },
     { href: '/categories/side-income', label: 'Side income programs' },
     { href: '/guides/how-cashback-signup-bonuses-work', label: 'How sign-up bonuses work' }
@@ -241,7 +244,8 @@ export const userInterviewsVsRespondentGuide: Guide = {
       heading: 'Referral bonuses compared',
       paragraphs: [
         'User Interviews runs two two-way referral types. The community referral pays $10 to you and $10 to your friend when the friend signs up with your link, is selected, and completes a first study. A featured study referral pays $30 each when the friend completes that specific study. The friend must be a first-time signup. There is no maximum number of referrals, and User Interviews says it may change amounts or suspend the program at any time. Bonuses are paid through Tremendous.',
-        'Respondent pays the referrer only. A signup referral pays $20 once the new user earns $75 or more in total incentives across completed studies and the payment status shows PAID. There is no time limit to reach $75. A project referral pays $50 when the new user completes a specific project with an incentive of $100 or more, up to 5 bonuses per project. Self-referrals and people who had an account before, even a deleted one, do not qualify. The official terms do not describe a signup bonus for the new participant.'
+        'Respondent pays the referrer only. A signup referral pays $20 once the new user earns $75 or more in total incentives across completed studies and the payment status shows PAID. There is no time limit to reach $75. A project referral pays $50 when the new user completes a specific project with an incentive of $100 or more, up to 5 bonuses per project. Self-referrals and people who had an account before, even a deleted one, do not qualify. The official terms do not describe a signup bonus for the new participant.',
+        'Those figures are from the help center on Nov 29, 2026. On December 15, 2026 the public refer-friends page and the help center did not show the same signup amount. Use the Respondent referral guide for that later check.'
       ],
       bullets: [
         'User Interviews community referral: $10 each, after one completed study.',
@@ -252,6 +256,7 @@ export const userInterviewsVsRespondentGuide: Guide = {
       links: [
         { href: UI_REFERRAL_HELP, label: 'User Interviews referral program' },
         { href: '/guides/user-interviews-referral-bonus', label: 'User Interviews referral bonus' },
+        { href: '/guides/respondent-referral-program', label: 'Respondent referral program' },
         { href: RESPONDENT_REFERRAL_HELP, label: 'Respondent referral policy' }
       ]
     },
@@ -316,6 +321,7 @@ export const userInterviewsVsRespondentGuide: Guide = {
   ],
   related: [
     { href: '/guides/user-interviews-referral-bonus', label: 'User Interviews referral bonus' },
+    { href: '/guides/respondent-referral-program', label: 'Respondent referral program' },
     { href: '/guides/how-to-get-paid-for-research-studies', label: 'How to get paid for research studies' },
     { href: '/stores/user-interviews', label: 'User Interviews store page' },
     { href: '/stores/respondent', label: 'Respondent store page' }

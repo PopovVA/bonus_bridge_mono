@@ -10,6 +10,7 @@ import {
   paidResearchStudiesGuide,
   userInterviewsVsRespondentGuide
 } from '@/lib/guide-entries-side-income'
+import { respondentReferralGuide } from '@/lib/guide-entries-respondent'
 import { tremendousRedemptionGuide } from '@/lib/guide-entries-tremendous'
 import { userInterviewsReferralGuide } from '@/lib/guide-entries-user-interviews'
 import { FTC_AFFILIATE_DISCLOSURE } from '@/lib/site-disclaimers'
@@ -631,6 +632,7 @@ export const guideList: Guide[] = [
   },
   paidResearchStudiesGuide,
   userInterviewsReferralGuide,
+  respondentReferralGuide,
   userInterviewsVsRespondentGuide,
   bankSignupBonusGuide,
   tremendousRedemptionGuide
@@ -658,6 +660,7 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
   finance: ['chime-referral-requirements', 'bank-account-sign-up-bonus', 'how-cashback-signup-bonuses-work'],
   'side-income': [
     'user-interviews-referral-bonus',
+    'respondent-referral-program',
     'how-to-get-paid-for-research-studies',
     'user-interviews-vs-respondent',
     'how-to-redeem-tremendous-gift-card'
@@ -682,6 +685,7 @@ const STORE_GUIDE_SLUGS: Record<string, string[]> = {
     'how-to-redeem-tremendous-gift-card'
   ],
   respondent: [
+    'respondent-referral-program',
     'user-interviews-vs-respondent',
     'how-to-get-paid-for-research-studies',
     'how-to-redeem-tremendous-gift-card'
