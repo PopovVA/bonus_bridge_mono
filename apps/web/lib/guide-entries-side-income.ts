@@ -365,6 +365,7 @@ export const bankSignupBonusGuide: Guide = {
       paragraphs: [
         'Most checking bonuses require a qualifying direct deposit. In plain terms, that is an ACH deposit from an employer, a payroll provider, or a government agency, such as a paycheck or benefits. Each provider writes its own definition, so read it closely.',
         'Peer-to-peer transfers usually do not count. Chime’s help center, for example, ties its standard referral to a single qualifying direct deposit of $200 or more within 45 days of opening the account, and points to a separate page that defines what qualifies. Moving money from your own account at another bank may or may not count, depending on the provider.',
+        'At Chime, Zelle cannot arrive at all, and a bank-to-bank transfer does not qualify. The Zelle direct deposit guide lists the eligible payers and the single deposit rule.',
         'The easiest way to qualify is to change where your paycheck goes, or to split it so part lands in the new account. Most payroll systems let you set a fixed amount per account. Make sure the split meets the minimum in a single deposit if the offer requires one.'
       ],
       bullets: [
@@ -374,7 +375,11 @@ export const bankSignupBonusGuide: Guide = {
       ],
       links: [
         { href: CHIME_REFERRAL_HELP, label: 'Chime standard referral rules' },
-        { href: '/guides/chime-referral-requirements', label: 'Chime referral requirements explained' }
+        { href: '/guides/chime-referral-requirements', label: 'Chime referral requirements explained' },
+        {
+          href: '/guides/does-zelle-count-as-direct-deposit-for-chime',
+          label: 'Does Zelle count as a Chime direct deposit?'
+        }
       ]
     },
     {
@@ -463,6 +468,7 @@ export const bankSignupBonusGuide: Guide = {
   ],
   related: [
     { href: '/guides/chime-referral-requirements', label: 'Chime referral requirements' },
+    { href: '/guides/does-zelle-count-as-direct-deposit-for-chime', label: 'Does Zelle count as a Chime direct deposit?' },
     { href: '/stores/chime', label: 'Chime store page' },
     { href: '/categories/finance', label: 'Finance programs' }
   ],
