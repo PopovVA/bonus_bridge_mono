@@ -19,9 +19,9 @@ function sample(overrides: Partial<Guide> = {}): Guide {
 
 describe('guides', () => {
   it('publishes unique titles within the search-result limit', () => {
-    expect(guideList).toHaveLength(15)
+    expect(guideList).toHaveLength(16)
     const titles = guideList.map((guide) => guide.metaTitle)
-    expect(new Set(titles).size).toBe(15)
+    expect(new Set(titles).size).toBe(16)
     for (const guide of guideList) {
       expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
       expect(guide.h1.length).toBeGreaterThan(0)
@@ -43,6 +43,10 @@ describe('guides', () => {
     expect(guidesForStore('user-interviews').map((guide) => guide.slug)).toContain('user-interviews-referral-bonus')
     expect(guidesForStore('user-interviews').map((guide) => guide.slug)).toContain('how-to-get-paid-for-research-studies')
     expect(guidesForStore('chime').map((guide) => guide.slug)).toContain('bank-account-sign-up-bonus')
+    expect(guidesForStore('chime').map((guide) => guide.slug)).toContain('does-zelle-count-as-direct-deposit-for-chime')
+    expect(guidesForCategory('finance').map((guide) => guide.slug)).toContain(
+      'does-zelle-count-as-direct-deposit-for-chime'
+    )
     for (const slug of ['how-to-get-paid-for-research-studies', 'user-interviews-vs-respondent', 'bank-account-sign-up-bonus']) {
       const guide = getGuideBySlug(slug)
       expect(guide).toBeDefined()
@@ -212,6 +216,63 @@ describe('guides', () => {
     ]) {
       const related = getGuideBySlug(slug)
       expect(JSON.stringify(related)).toContain('/guides/respondent-referral-program')
+    }
+  })
+
+  it('publishes the Chime Zelle direct deposit guide in range, dated, and linked both ways', () => {
+    const guide = getGuideBySlug('does-zelle-count-as-direct-deposit-for-chime')
+    if (!guide) throw new Error('missing chime zelle guide')
+    const parts = [
+      guide.h1,
+      guide.description,
+      ...guide.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...section.bullets]),
+      guide.table.caption,
+      ...guide.table.columns,
+      ...guide.table.rows.flat(),
+      ...guide.faqs.flatMap((faq) => [faq.question, faq.answer])
+    ]
+    const words = parts.join(' ').split(/\s+/).filter(Boolean)
+    expect(words.length).toBeGreaterThanOrEqual(1200)
+    expect(words.length).toBeLessThanOrEqual(1500)
+    expect(guide.publishedAt).toBe('2026-12-18T18:00:00.000Z')
+    expect(guide.updatedAt).toBe('2026-12-18T18:00:00.000Z')
+    const text = JSON.stringify(guide)
+    expect(text).toContain('Checked December 18, 2026')
+    expect(text).toContain('$200')
+    expect(text).toContain('$100')
+    expect(text).toContain('10 successful referrals')
+    expect(text).not.toMatch(/[\u2013\u2014]/)
+    expect(text).not.toContain('--')
+    expect(text.toLowerCase()).not.toContain('public.com')
+    expect(text.toLowerCase()).not.toContain('sofi')
+    expect(text.toLowerCase()).not.toContain('coinbase')
+    expect(text.toLowerCase()).not.toContain('gemini')
+    expect(text.toLowerCase()).not.toContain('uphold')
+    expect(text.toLowerCase()).not.toMatch(/\briver\b/)
+    expect(guide.faqs.at(-1)?.question).toBe('How does BonusBridge get paid?')
+    expect(guide.faqs.at(-1)?.answer.toLowerCase()).toContain('referral')
+    expect(guide.related.map((link) => link.href)).toEqual(
+      expect.arrayContaining([
+        '/stores/chime',
+        '/categories/finance',
+        '/guides/chime-referral-requirements',
+        '/guides/bank-account-sign-up-bonus'
+      ])
+    )
+    expect(guide.description.length).toBeGreaterThanOrEqual(40)
+    expect(guide.description.length).toBeLessThanOrEqual(170)
+    expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
+    const outboundHosts = guide.outbound.map((link) => new URL(link.href).hostname)
+    expect(outboundHosts).toEqual(['www.chime.com'])
+    for (const section of guide.sections) {
+      for (const link of section.links) {
+        if (link.href.startsWith('/')) continue
+        const host = new URL(link.href).hostname
+        expect(host === 'help.chime.com' || host === 'www.chime.com').toBe(true)
+      }
+    }
+    for (const slug of ['chime-referral-requirements', 'bank-account-sign-up-bonus']) {
+      expect(JSON.stringify(getGuideBySlug(slug))).toContain('/guides/does-zelle-count-as-direct-deposit-for-chime')
     }
   })
 

@@ -10,6 +10,7 @@ import {
   paidResearchStudiesGuide,
   userInterviewsVsRespondentGuide
 } from '@/lib/guide-entries-side-income'
+import { chimeZelleDirectDepositGuide } from '@/lib/guide-entries-chime-zelle'
 import { respondentReferralGuide } from '@/lib/guide-entries-respondent'
 import { tremendousRedemptionGuide } from '@/lib/guide-entries-tremendous'
 import { userInterviewsReferralGuide } from '@/lib/guide-entries-user-interviews'
@@ -306,7 +307,7 @@ export const guideList: Guide[] = [
     description:
       'Chime’s standard referral rules: a $200 qualifying direct deposit within 45 days, card activation, and a 10-referral calendar-year cap.',
     publishedAt: UPDATED,
-    updatedAt: UPDATED,
+    updatedAt: '2026-12-18T18:00:00.000Z',
     sections: [
       {
         id: 'standard-rules',
@@ -333,15 +334,18 @@ export const guideList: Guide[] = [
         id: 'what-counts',
         heading: 'What counts as a direct deposit',
         paragraphs: [
-          'Qualifying direct deposits are payroll, benefits, tax refunds, and other ACH deposits from an employer, government agency, or payroll provider into the Chime deposit account. Person-to-person transfers do not count. Sending money from Venmo, PayPal, Cash App, Zelle, or a friend’s bank app is not a payroll direct deposit.',
+          'Qualifying direct deposits come from an employer, a payroll provider, a gig economy payer, or a government benefits payer. Person-to-person transfers do not count. Sending money from Venmo, PayPal, Cash App, Zelle, or a friend’s bank app is not a payroll direct deposit. The Zelle guide explains both reasons a Zelle payment fails, including why a tax refund does not qualify.',
           'Moving money from your own account can also fail the test when it is not an employer or government ACH. If a deposit label looks like a transfer, do not assume Chime will count it.'
         ],
         bullets: [
           'Counts when it is a real payroll or government ACH of at least $200.',
           'Does not count: Venmo, PayPal, Cash App, Zelle, and similar peer-to-peer transfers.',
-          'Split deposits still need to meet the minimum if Chime requires a single qualifying deposit. Confirm that wording in the app.'
+          'Multiple smaller deposits do not combine. One qualifying direct deposit must be $200 or more.'
         ],
-        links: [{ href: '/articles/chime-1000-two-friends', label: 'Chime rules article' }]
+        links: [
+          { href: '/guides/does-zelle-count-as-direct-deposit-for-chime', label: 'Does Zelle count as a Chime direct deposit?' },
+          { href: '/articles/chime-1000-two-friends', label: 'Chime rules article' }
+        ]
       },
       {
         id: 'cap',
@@ -407,6 +411,7 @@ export const guideList: Guide[] = [
       }
     ],
     related: [
+      { href: '/guides/does-zelle-count-as-direct-deposit-for-chime', label: 'Does Zelle count as a Chime direct deposit?' },
       { href: '/articles/chime-1000-two-friends', label: 'Chime referral rules article' },
       { href: '/stores/chime', label: 'Chime store page' },
       { href: '/categories/finance', label: 'Finance stores' }
@@ -635,7 +640,8 @@ export const guideList: Guide[] = [
   respondentReferralGuide,
   userInterviewsVsRespondentGuide,
   bankSignupBonusGuide,
-  tremendousRedemptionGuide
+  tremendousRedemptionGuide,
+  chimeZelleDirectDepositGuide
 ]
 
 const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
@@ -657,7 +663,12 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'how-cashback-signup-bonuses-work',
     'best-cashback-portals-2026'
   ],
-  finance: ['chime-referral-requirements', 'bank-account-sign-up-bonus', 'how-cashback-signup-bonuses-work'],
+  finance: [
+    'chime-referral-requirements',
+    'does-zelle-count-as-direct-deposit-for-chime',
+    'bank-account-sign-up-bonus',
+    'how-cashback-signup-bonuses-work'
+  ],
   'side-income': [
     'user-interviews-referral-bonus',
     'respondent-referral-program',
@@ -677,7 +688,11 @@ const STORE_GUIDE_SLUGS: Record<string, string[]> = {
   ],
   topcashback: ['topcashback-referral-program', 'topcashback-missing-cashback-claim', 'rakuten-vs-topcashback', 'how-cashback-signup-bonuses-work'],
   honey: ['paypal-honey-referral-points', 'best-cashback-portals-2026', 'how-cashback-signup-bonuses-work'],
-  chime: ['chime-referral-requirements', 'bank-account-sign-up-bonus'],
+  chime: [
+    'chime-referral-requirements',
+    'does-zelle-count-as-direct-deposit-for-chime',
+    'bank-account-sign-up-bonus'
+  ],
   'user-interviews': [
     'user-interviews-referral-bonus',
     'user-interviews-vs-respondent',

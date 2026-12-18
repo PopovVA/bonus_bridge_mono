@@ -63,7 +63,13 @@ function card(overrides: Partial<PromoCardModel> = {}): PromoCardModel {
 
 describe('promo file schema', () => {
   it('loads the live file and accepts the documented example', () => {
-    expect(promos.map((item) => item.id)).toEqual(['crocs-black-friday-sale-2026'])
+    expect(promos.map((item) => item.id)).toEqual([
+      'crocs-black-friday-sale-2026',
+      'samsung-paypal75-2026',
+      'shake-shack-ourtreat-bogo-dec-2026',
+      'crocs-buy-2-take-30-dec-2026',
+      'wellby-gift2026-checking-bonus'
+    ])
     expect(promos[0]?.store).toBe('Crocs')
     expect(promos[0]?.code).toBeNull()
     const readme = fs.readFileSync(path.resolve(import.meta.dirname, '../content/README.md'), 'utf8')
