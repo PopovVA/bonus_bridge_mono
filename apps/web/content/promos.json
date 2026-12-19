@@ -69,5 +69,19 @@
     "source": "Wellby holiday email and wellbyfinancial.com checking offer terms",
     "checkedAt": "2026-12-18",
     "category": "banking"
+  },
+  {
+    "id": "wellby-pear2026-checking-bonus",
+    "store": "Wellby Financial",
+    "storeSlug": null,
+    "title": "$100 new checking bonus with code PEAR2026",
+    "code": "PEAR2026",
+    "description": "Open a new Wellby Secure Spending checking account and enter promo code PEAR2026 on the application. Receive at least $300 in direct deposits within one calendar month during the first 60 days to get a $100 bonus.",
+    "terms": "Oct 1 to Dec 31, 2026. Age 18 or older, first Secure Spending account only, one promo per member. Code must be entered when applying. May not be available outside the Wellby service area.",
+    "url": "https://www.wellbyfinancial.com/checking-account-offer/",
+    "expiresAt": "2026-12-31T23:59:00-06:00",
+    "source": "Wellby email and wellbyfinancial.com checking offer terms",
+    "checkedAt": "2026-12-19",
+    "category": "banking"
   }
 ]
