@@ -49,11 +49,11 @@
     "title": "Buy 2, take 30% off select styles",
     "code": null,
     "description": "Buy 2 select styles at Crocs and take 30% off. The discount is applied in the cart, and no code is needed.",
-    "terms": "Online at Crocs.com, select styles, while supplies last. Cannot be combined with other offers. Ends Dec 17, 2026, 11:59 pm MT.",
+    "terms": "Online at Crocs.com, select styles, while supplies last. Cannot be combined with other offers. Ends Dec 20, 2026, 11:59 pm MT.",
     "url": "https://www.crocs.com/c/Buy2take30perexclusions",
-    "expiresAt": "2026-12-17T23:59:00-07:00",
+    "expiresAt": "2026-12-20T23:59:00-07:00",
     "source": "brand newsletter and crocs.com buy 2 offer page",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-21",
     "category": "shopping"
   },
   {
@@ -83,5 +83,19 @@
     "source": "Wellby email and wellbyfinancial.com checking offer terms",
     "checkedAt": "2026-12-19",
     "category": "banking"
+  },
+  {
+    "id": "current-holiday-sale-dec-2026",
+    "store": "Current",
+    "storeSlug": null,
+    "title": "Holiday sale, up to 30% off sitewide",
+    "code": null,
+    "description": "Current lists up to 30% off sitewide for its holiday sale. The discount is shown on the sale page, and no code is needed.",
+    "terms": "Holiday sale on currentbackyard.com, up to 30% off sitewide. Ends Dec 21, 2026.",
+    "url": "https://currentbackyard.com/collections/holiday-sale",
+    "expiresAt": "2026-12-21T23:59:00-05:00",
+    "source": "Current email and currentbackyard.com holiday sale page",
+    "checkedAt": "2026-12-21",
+    "category": "shopping"
   }
 ]
