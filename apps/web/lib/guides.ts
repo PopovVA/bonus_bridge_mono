@@ -12,6 +12,7 @@ import {
 } from '@/lib/guide-entries-side-income'
 import { chimeZelleDirectDepositGuide } from '@/lib/guide-entries-chime-zelle'
 import { respondentReferralGuide } from '@/lib/guide-entries-respondent'
+import { taxableReferralBonusesGuide } from '@/lib/guide-entries-taxable-referrals'
 import { tremendousRedemptionGuide } from '@/lib/guide-entries-tremendous'
 import { userInterviewsReferralGuide } from '@/lib/guide-entries-user-interviews'
 import { FTC_AFFILIATE_DISCLOSURE } from '@/lib/site-disclaimers'
@@ -206,7 +207,10 @@ export const guideList: Guide[] = [
           'Signup bonus: extra credit for a new account if the qualifying action happens in time.',
           'Referral bonus: what the member who shared the link may earn after you qualify.'
         ],
-        links: [{ href: '/disclosures', label: 'Programs we will and will not list' }]
+        links: [
+          { href: '/disclosures', label: 'Programs we will and will not list' },
+          { href: '/guides/are-referral-bonuses-taxable', label: 'Are referral bonuses taxable?' }
+        ]
       },
       {
         id: 'pending',
@@ -292,6 +296,7 @@ export const guideList: Guide[] = [
       { href: '/guides/rakuten-in-store-cash-back', label: 'How Rakuten in-store cash back works' },
       { href: '/guides/topcashback-referral-program', label: 'TopCashback referral requirements' },
       { href: '/guides/rakuten-vs-topcashback', label: 'Rakuten vs TopCashback' },
+      { href: '/guides/are-referral-bonuses-taxable', label: 'Are referral bonuses taxable?' },
       { href: '/stores/rakuten', label: 'Rakuten' },
       { href: '/stores/topcashback', label: 'TopCashback' }
     ],
@@ -357,10 +362,11 @@ export const guideList: Guide[] = [
         bullets: [
           'Cap: 10 successful referrals each calendar year.',
           'Unsuccessful invites, or invites that never get a qualifying deposit, do not increase that count.',
-          'Tax reporting can apply to bonuses. Chime and your own records control that, not this site.'
+          'Tax reporting can apply to bonuses. Chime and your own records control that, not this site. The taxable referral bonus guide covers the forms and the no 1099 rule.'
         ],
         links: [
           { href: '/categories/finance', label: 'Finance category' },
+          { href: '/guides/are-referral-bonuses-taxable', label: 'Are referral bonuses taxable?' },
           { href: '/disclosures', label: 'Why some finance referrals are unlisted' }
         ]
       },
@@ -412,6 +418,7 @@ export const guideList: Guide[] = [
     ],
     related: [
       { href: '/guides/does-zelle-count-as-direct-deposit-for-chime', label: 'Does Zelle count as a Chime direct deposit?' },
+      { href: '/guides/are-referral-bonuses-taxable', label: 'Are referral bonuses taxable?' },
       { href: '/articles/chime-1000-two-friends', label: 'Chime referral rules article' },
       { href: '/stores/chime', label: 'Chime store page' },
       { href: '/categories/finance', label: 'Finance stores' }
@@ -641,7 +648,8 @@ export const guideList: Guide[] = [
   userInterviewsVsRespondentGuide,
   bankSignupBonusGuide,
   tremendousRedemptionGuide,
-  chimeZelleDirectDepositGuide
+  chimeZelleDirectDepositGuide,
+  taxableReferralBonusesGuide
 ]
 
 const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
@@ -653,7 +661,8 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'topcashback-missing-cashback-claim',
     'paypal-honey-referral-points',
     'how-cashback-signup-bonuses-work',
-    'best-cashback-portals-2026'
+    'best-cashback-portals-2026',
+    'are-referral-bonuses-taxable'
   ],
   electronics: [
     'rakuten-in-store-cash-back',
@@ -667,14 +676,16 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'chime-referral-requirements',
     'does-zelle-count-as-direct-deposit-for-chime',
     'bank-account-sign-up-bonus',
-    'how-cashback-signup-bonuses-work'
+    'how-cashback-signup-bonuses-work',
+    'are-referral-bonuses-taxable'
   ],
   'side-income': [
     'user-interviews-referral-bonus',
     'respondent-referral-program',
     'how-to-get-paid-for-research-studies',
     'user-interviews-vs-respondent',
-    'how-to-redeem-tremendous-gift-card'
+    'how-to-redeem-tremendous-gift-card',
+    'are-referral-bonuses-taxable'
   ]
 }
 
@@ -684,20 +695,23 @@ const STORE_GUIDE_SLUGS: Record<string, string[]> = {
     'rakuten-referral-bonus-how-it-works',
     'rakuten-vs-topcashback',
     'how-cashback-signup-bonuses-work',
-    'best-cashback-portals-2026'
+    'best-cashback-portals-2026',
+    'are-referral-bonuses-taxable'
   ],
   topcashback: ['topcashback-referral-program', 'topcashback-missing-cashback-claim', 'rakuten-vs-topcashback', 'how-cashback-signup-bonuses-work'],
   honey: ['paypal-honey-referral-points', 'best-cashback-portals-2026', 'how-cashback-signup-bonuses-work'],
   chime: [
     'chime-referral-requirements',
     'does-zelle-count-as-direct-deposit-for-chime',
-    'bank-account-sign-up-bonus'
+    'bank-account-sign-up-bonus',
+    'are-referral-bonuses-taxable'
   ],
   'user-interviews': [
     'user-interviews-referral-bonus',
     'user-interviews-vs-respondent',
     'how-to-get-paid-for-research-studies',
-    'how-to-redeem-tremendous-gift-card'
+    'how-to-redeem-tremendous-gift-card',
+    'are-referral-bonuses-taxable'
   ],
   respondent: [
     'respondent-referral-program',

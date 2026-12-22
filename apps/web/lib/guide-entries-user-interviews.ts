@@ -144,6 +144,7 @@ export const userInterviewsReferralGuide: Guide = {
       links: [
         { href: UI_TAX_HELP, label: 'Are study incentives taxable income?' },
         { href: UI_PAYMENT_HELP, label: 'When a study incentive is paid' },
+        { href: '/guides/are-referral-bonuses-taxable', label: 'Are referral bonuses taxable?' },
         { href: '/guides/user-interviews-vs-respondent', label: 'How Respondent referrals differ' }
       ]
     }
@@ -204,7 +205,8 @@ export const userInterviewsReferralGuide: Guide = {
     { href: '/guides/user-interviews-vs-respondent', label: 'User Interviews vs Respondent' },
     { href: '/guides/respondent-referral-program', label: 'Respondent referral program' },
     { href: '/guides/how-to-get-paid-for-research-studies', label: 'How to get paid for research studies' },
-    { href: '/guides/how-to-redeem-tremendous-gift-card', label: 'How to redeem a Tremendous gift card' }
+    { href: '/guides/how-to-redeem-tremendous-gift-card', label: 'How to redeem a Tremendous gift card' },
+    { href: '/guides/are-referral-bonuses-taxable', label: 'Are referral bonuses taxable?' }
   ],
   outbound: [{ href: requirePublicReferralUrl('user-interviews'), label: 'Join User Interviews' }]
 }

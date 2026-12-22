@@ -19,9 +19,9 @@ function sample(overrides: Partial<Guide> = {}): Guide {
 
 describe('guides', () => {
   it('publishes unique titles within the search-result limit', () => {
-    expect(guideList).toHaveLength(16)
+    expect(guideList).toHaveLength(17)
     const titles = guideList.map((guide) => guide.metaTitle)
-    expect(new Set(titles).size).toBe(16)
+    expect(new Set(titles).size).toBe(17)
     for (const guide of guideList) {
       expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
       expect(guide.h1.length).toBeGreaterThan(0)
@@ -36,7 +36,8 @@ describe('guides', () => {
       'respondent-referral-program',
       'how-to-get-paid-for-research-studies',
       'user-interviews-vs-respondent',
-      'how-to-redeem-tremendous-gift-card'
+      'how-to-redeem-tremendous-gift-card',
+      'are-referral-bonuses-taxable'
     ])
     expect(guidesForStore('respondent').map((guide) => guide.slug)).toContain('respondent-referral-program')
     expect(guidesForStore('respondent').map((guide) => guide.slug)).toContain('user-interviews-vs-respondent')
@@ -47,6 +48,11 @@ describe('guides', () => {
     expect(guidesForCategory('finance').map((guide) => guide.slug)).toContain(
       'does-zelle-count-as-direct-deposit-for-chime'
     )
+    expect(guidesForCategory('finance').map((guide) => guide.slug)).toContain('are-referral-bonuses-taxable')
+    expect(guidesForCategory('shopping').map((guide) => guide.slug)).toContain('are-referral-bonuses-taxable')
+    expect(guidesForStore('chime').map((guide) => guide.slug)).toContain('are-referral-bonuses-taxable')
+    expect(guidesForStore('rakuten').map((guide) => guide.slug)).toContain('are-referral-bonuses-taxable')
+    expect(guidesForStore('user-interviews').map((guide) => guide.slug)).toContain('are-referral-bonuses-taxable')
     for (const slug of ['how-to-get-paid-for-research-studies', 'user-interviews-vs-respondent', 'bank-account-sign-up-bonus']) {
       const guide = getGuideBySlug(slug)
       expect(guide).toBeDefined()
@@ -273,6 +279,82 @@ describe('guides', () => {
     }
     for (const slug of ['chime-referral-requirements', 'bank-account-sign-up-bonus']) {
       expect(JSON.stringify(getGuideBySlug(slug))).toContain('/guides/does-zelle-count-as-direct-deposit-for-chime')
+    }
+  })
+
+  it('publishes the taxable referral bonus guide in range, dated, and linked both ways', () => {
+    const guide = getGuideBySlug('are-referral-bonuses-taxable')
+    if (!guide) throw new Error('missing taxable referral guide')
+    const parts = [
+      guide.h1,
+      guide.description,
+      ...guide.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...section.bullets]),
+      guide.table.caption,
+      ...guide.table.columns,
+      ...guide.table.rows.flat(),
+      ...guide.faqs.flatMap((faq) => [faq.question, faq.answer])
+    ]
+    const words = parts.join(' ').split(/\s+/).filter(Boolean)
+    expect(words.length).toBeGreaterThanOrEqual(1200)
+    expect(words.length).toBeLessThanOrEqual(1500)
+    expect(guide.publishedAt).toBe('2026-12-22T18:00:00.000Z')
+    expect(guide.updatedAt).toBe('2026-12-22T18:00:00.000Z')
+    const text = JSON.stringify(guide)
+    expect(text).toContain('Checked December 22, 2026')
+    expect(text).toContain('$2,000')
+    expect(text).toContain('$600')
+    expect(text).toContain('$10')
+    expect(text).toContain('$20,000')
+    expect(text).toContain('Publication 525')
+    expect(text).toContain('not tax or legal advice')
+    expect(text).not.toMatch(/[\u2013\u2014]/)
+    expect(text).not.toContain('--')
+    expect(text.toLowerCase()).not.toContain('public.com')
+    expect(text.toLowerCase()).not.toContain('sofi')
+    expect(text.toLowerCase()).not.toContain('lyft')
+    expect(text.toLowerCase()).not.toContain('coinbase')
+    expect(text.toLowerCase()).not.toContain('gemini')
+    expect(text.toLowerCase()).not.toContain('uphold')
+    expect(text.toLowerCase()).not.toMatch(/\briver\b/)
+    expect(guide.faqs.at(-1)?.question).toBe('How does BonusBridge get paid?')
+    expect(guide.faqs.at(-1)?.answer.toLowerCase()).toContain('referral')
+    expect(guide.related.map((link) => link.href)).toEqual(
+      expect.arrayContaining([
+        '/stores/chime',
+        '/stores/rakuten',
+        '/stores/user-interviews',
+        '/categories/finance',
+        '/categories/shopping',
+        '/categories/side-income',
+        '/guides/bank-account-sign-up-bonus',
+        '/guides/chime-referral-requirements',
+        '/guides/how-cashback-signup-bonuses-work',
+        '/guides/user-interviews-referral-bonus'
+      ])
+    )
+    expect(guide.description.length).toBeGreaterThanOrEqual(40)
+    expect(guide.description.length).toBeLessThanOrEqual(170)
+    expect(guide.description).toContain('Checked December 22, 2026.')
+    expect(guide.metaTitle.length).toBeLessThanOrEqual(60)
+    expect(guide.metaTitle.endsWith(' | BonusBridge')).toBe(true)
+    const outboundHosts = guide.outbound.map((link) => new URL(link.href).hostname)
+    expect(outboundHosts).toEqual(['www.chime.com', 'www.rakuten.com', 'www.userinterviews.com'])
+    for (const section of guide.sections) {
+      for (const link of section.links) {
+        if (link.href.startsWith('/')) continue
+        const host = new URL(link.href).hostname
+        expect(
+          host === 'www.irs.gov' || host === 'help.chime.com' || host === 'support.userinterviews.com'
+        ).toBe(true)
+      }
+    }
+    for (const slug of [
+      'bank-account-sign-up-bonus',
+      'chime-referral-requirements',
+      'how-cashback-signup-bonuses-work',
+      'user-interviews-referral-bonus'
+    ]) {
+      expect(JSON.stringify(getGuideBySlug(slug))).toContain('/guides/are-referral-bonuses-taxable')
     }
   })
 
