@@ -68,7 +68,9 @@ describe('promo file schema', () => {
       'samsung-paypal75-2026',
       'shake-shack-ourtreat-bogo-dec-2026',
       'crocs-buy-2-take-30-dec-2026',
-      'wellby-gift2026-checking-bonus'
+      'wellby-gift2026-checking-bonus',
+      'wellby-pear2026-checking-bonus',
+      'current-holiday-sale-dec-2026'
     ])
     expect(promos[0]?.store).toBe('Crocs')
     expect(promos[0]?.code).toBeNull()

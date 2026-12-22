@@ -419,13 +419,16 @@ export const bankSignupBonusGuide: Guide = {
       id: 'taxes',
       heading: 'Taxes on bank bonuses',
       paragraphs: [
-        'A cash bank bonus is taxable income. Banks commonly report it as interest on Form 1099-INT. The IRS says payers file Form 1099-INT for each person paid at least $10 of reportable interest. Some providers report bonuses on a different form. Either way, include it on your return and keep the form with your records.'
+        'A cash bank bonus is taxable income. Banks commonly report it as interest on Form 1099-INT. The IRS says payers file Form 1099-INT for each person paid at least $10 of reportable interest. Some providers report bonuses on a different form. Either way, include it on your return and keep the form with your records. The taxable referral bonus guide covers referral credits, shopping cash back, and the rule that a missing 1099 does not make income tax free.'
       ],
       bullets: [
         'Expect a 1099 in early the next year if the bonus is reportable.',
         'Report the bonus even if you do not receive a form.'
       ],
-      links: [{ href: IRS_1099_INT, label: 'IRS: About Form 1099-INT' }]
+      links: [
+        { href: IRS_1099_INT, label: 'IRS: About Form 1099-INT' },
+        { href: '/guides/are-referral-bonuses-taxable', label: 'Are referral bonuses taxable?' }
+      ]
     }
   ],
   table: {
@@ -469,6 +472,7 @@ export const bankSignupBonusGuide: Guide = {
   related: [
     { href: '/guides/chime-referral-requirements', label: 'Chime referral requirements' },
     { href: '/guides/does-zelle-count-as-direct-deposit-for-chime', label: 'Does Zelle count as a Chime direct deposit?' },
+    { href: '/guides/are-referral-bonuses-taxable', label: 'Are referral bonuses taxable?' },
     { href: '/stores/chime', label: 'Chime store page' },
     { href: '/categories/finance', label: 'Finance programs' }
   ],
