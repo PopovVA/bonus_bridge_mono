@@ -35,11 +35,11 @@
     "title": "Buy one single ShackBurger, get one free",
     "code": "OURTREAT",
     "description": "Add two single ShackBurgers and enter code OURTREAT at checkout to get one of them free. Maximum savings are $9.99.",
-    "terms": "Orders fulfilled Dec 15 to Dec 21, 2026. Single ShackBurgers only. Participating locations in the contiguous US. Not valid for drive thru or third party delivery.",
-    "url": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
-    "expiresAt": "2026-12-21T23:59:00-08:00",
-    "source": "brand newsletter and shakeshack.com December deals page",
-    "checkedAt": "2026-12-16",
+    "terms": "Orders fulfilled Dec 15 to Dec 31, 2026. Single ShackBurgers only. Participating locations in the contiguous US. Not valid for drive thru or third party delivery.",
+    "url": "https://shakeshack.com/national-regional-offers",
+    "expiresAt": "2026-12-31T23:59:00-08:00",
+    "source": "brand newsletter and shakeshack.com national and regional offers",
+    "checkedAt": "2026-12-23",
     "category": "food"
   },
   {
@@ -96,6 +96,34 @@
     "expiresAt": "2026-12-21T23:59:00-05:00",
     "source": "Current email and currentbackyard.com holiday sale page",
     "checkedAt": "2026-12-21",
+    "category": "shopping"
+  },
+  {
+    "id": "shake-shack-truffle-sauce-dec-2026",
+    "store": "Shake Shack",
+    "storeSlug": null,
+    "title": "Free side of Black Truffle Sauce with any purchase",
+    "code": "TRUFFLE",
+    "description": "Add a side of Black Truffle Sauce and at least one other menu item, then enter code TRUFFLE at checkout to get the sauce free.",
+    "terms": "Orders fulfilled Dec 22 to Dec 31, 2026. One free side of Truffle Sauce per order. Participating locations in the contiguous US. Not valid for drive thru or third party delivery.",
+    "url": "https://shakeshack.com/national-regional-offers",
+    "expiresAt": "2026-12-31T23:59:00-08:00",
+    "source": "brand newsletter and shakeshack.com national and regional offers",
+    "checkedAt": "2026-12-23",
+    "category": "food"
+  },
+  {
+    "id": "crocs-25-off-winter-favorites-dec-2026",
+    "store": "Crocs",
+    "storeSlug": null,
+    "title": "25% off Winter Favorites, select styles",
+    "code": null,
+    "description": "Crocs takes 25% off Winter Favorites and select styles online. The discount is applied in the cart, and no code is needed.",
+    "terms": "Online at Crocs.com, select styles. Cannot be combined with other offers. Ends Dec 23, 2026, 11:59 pm MT.",
+    "url": "https://www.crocs.com/c/crocs-deals",
+    "expiresAt": "2026-12-23T23:59:00-07:00",
+    "source": "brand newsletter and crocs.com homepage banner",
+    "checkedAt": "2026-12-23",
     "category": "shopping"
   }
 ]
