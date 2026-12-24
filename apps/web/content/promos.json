@@ -125,5 +125,34 @@
     "source": "brand newsletter and crocs.com homepage banner",
     "checkedAt": "2026-12-23",
     "category": "shopping"
+  },
+  {
+    "id": "shake-shack-chicken-sunday-dec-2026",
+    "store": "Shake Shack",
+    "storeSlug": null,
+    "title": "Free Chicken Shack on Sundays with a $10 purchase",
+    "code": "CHICKENSUNDAY",
+    "description": "On Sundays, spend at least $10 and enter code CHICKENSUNDAY to get a free Chicken Shack or Chicken Shack Lettuce Wrap. Maximum savings are $9.99.",
+    "terms": "Orders fulfilled on Sundays through Sunday, Dec 27, 2026. $10 minimum. One free Chicken Shack or Lettuce Wrap per order. Participating US locations. Not valid for drive thru or third party delivery.",
+    "url": "https://shakeshack.com/national-regional-offers",
+    "expiresAt": "2026-12-27T23:59:00-08:00",
+    "source": "shakeshack.com national and regional offers",
+    "checkedAt": "2026-12-24",
+    "category": "food"
+  },
+  {
+    "id": "playstation-store-holiday-sale-2026",
+    "store": "PlayStation Store",
+    "storeSlug": null,
+    "title": "Holiday Sale, up to 75% off selected games",
+    "code": null,
+    "description": "PlayStation Store discounts selected games by up to 75% during its Holiday Sale. The sale price is shown on the store, and no code is needed.",
+    "terms": "Runs from Dec 21, 2026 through Jan 20, 2027, 11:59 pm PST. Some titles leave the sale earlier. Lineup and discounts vary by region.",
+    "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
+    "startsAt": "2026-12-21T00:00:00-08:00",
+    "expiresAt": "2027-01-20T23:59:00-08:00",
+    "source": "PlayStation Store email and PlayStation Blog",
+    "checkedAt": "2026-12-24",
+    "category": "gaming"
   }
 ]
