@@ -150,7 +150,8 @@ export const rakutenInStoreCashBackGuide: Guide = {
     { href: '/guides/rakuten-referral-bonus-how-it-works', label: 'Rakuten referral bonus: how it works' },
     { href: '/guides/rakuten-vs-topcashback', label: 'Rakuten vs TopCashback' },
     { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback sign-up bonuses work' },
-    { href: '/guides/best-cashback-portals-2026', label: 'Best US cashback portals for 2026' }
+    { href: '/guides/best-cashback-portals-2026', label: 'Best US cashback portals for 2026' },
+    { href: '/guides/stacking-cashback-portal-credit-card-rewards', label: 'Stacking a cashback portal with card rewards' }
   ],
   outbound: [{ href: 'https://www.rakuten.com/r/MVADIM7', label: 'Join Rakuten' }]
 }

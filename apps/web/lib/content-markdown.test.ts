@@ -148,10 +148,14 @@ describe('content markdown', () => {
     expect(full).toContain('/guides/rakuten-in-store-cash-back')
     expect(full).toContain('/guides/does-zelle-count-as-direct-deposit-for-chime')
     expect(full).toContain('/guides/are-referral-bonuses-taxable')
+    expect(full).toContain('/guides/stacking-cashback-portal-credit-card-rewards')
     expect(await markdownByKind('guides', 'does-zelle-count-as-direct-deposit-for-chime')).toContain(
       'Checked December 18, 2026'
     )
     expect(await markdownByKind('guides', 'are-referral-bonuses-taxable')).toContain('Checked December 22, 2026')
+    expect(await markdownByKind('guides', 'stacking-cashback-portal-credit-card-rewards')).toContain(
+      'Checked December 25, 2026'
+    )
     expect(await markdownByKind('guides', 'rakuten-in-store-cash-back')).toContain('Checked Dec 1, 2026')
     expect(full).toContain('/stores/user-interviews')
     expect(full).toContain('/stores/respondent')

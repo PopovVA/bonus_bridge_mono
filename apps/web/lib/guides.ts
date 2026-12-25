@@ -12,6 +12,7 @@ import {
 } from '@/lib/guide-entries-side-income'
 import { chimeZelleDirectDepositGuide } from '@/lib/guide-entries-chime-zelle'
 import { respondentReferralGuide } from '@/lib/guide-entries-respondent'
+import { stackingCashbackPortalGuide } from '@/lib/guide-entries-stacking-cashback'
 import { taxableReferralBonusesGuide } from '@/lib/guide-entries-taxable-referrals'
 import { tremendousRedemptionGuide } from '@/lib/guide-entries-tremendous'
 import { userInterviewsReferralGuide } from '@/lib/guide-entries-user-interviews'
@@ -177,6 +178,7 @@ export const guideList: Guide[] = [
       { href: '/guides/topcashback-referral-program', label: 'TopCashback referral requirements' },
       { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback signup bonuses work' },
       { href: '/guides/best-cashback-portals-2026', label: 'Best US cashback portals for 2026' },
+      { href: '/guides/stacking-cashback-portal-credit-card-rewards', label: 'Stacking a cashback portal with card rewards' },
       { href: '/categories/shopping', label: 'Shopping stores' }
     ],
     outbound: [
@@ -297,6 +299,7 @@ export const guideList: Guide[] = [
       { href: '/guides/topcashback-referral-program', label: 'TopCashback referral requirements' },
       { href: '/guides/rakuten-vs-topcashback', label: 'Rakuten vs TopCashback' },
       { href: '/guides/are-referral-bonuses-taxable', label: 'Are referral bonuses taxable?' },
+      { href: '/guides/stacking-cashback-portal-credit-card-rewards', label: 'Stacking a cashback portal with card rewards' },
       { href: '/stores/rakuten', label: 'Rakuten' },
       { href: '/stores/topcashback', label: 'TopCashback' }
     ],
@@ -485,7 +488,8 @@ export const guideList: Guide[] = [
         ],
         links: [
           { href: '/guides/how-cashback-signup-bonuses-work', label: 'Why tracking fails' },
-          { href: '/guides/rakuten-in-store-cash-back', label: 'How Rakuten in-store cash back works' }
+          { href: '/guides/rakuten-in-store-cash-back', label: 'How Rakuten in-store cash back works' },
+          { href: '/guides/stacking-cashback-portal-credit-card-rewards', label: 'Stacking a portal with card rewards' }
         ]
       },
       {
@@ -541,6 +545,7 @@ export const guideList: Guide[] = [
       { href: '/guides/rakuten-in-store-cash-back', label: 'How Rakuten in-store cash back works' },
       { href: '/guides/topcashback-referral-program', label: 'TopCashback referral requirements' },
       { href: '/guides/rakuten-vs-topcashback', label: 'Rakuten vs TopCashback' },
+      { href: '/guides/stacking-cashback-portal-credit-card-rewards', label: 'Stacking a cashback portal with card rewards' },
       { href: '/categories/shopping', label: 'Shopping stores' },
       { href: '/categories/electronics', label: 'Electronics stores' }
     ],
@@ -601,7 +606,10 @@ export const guideList: Guide[] = [
           'Disable other extensions when you start an order from a portal.',
           'Compare portals before you choose which one to use for a big order.'
         ],
-        links: [{ href: '/guides/best-cashback-portals-2026', label: 'US cashback portals compared' }]
+        links: [
+          { href: '/guides/best-cashback-portals-2026', label: 'US cashback portals compared' },
+          { href: '/guides/stacking-cashback-portal-credit-card-rewards', label: 'Stacking a portal with card rewards' }
+        ]
       }
     ],
     table: {
@@ -638,7 +646,8 @@ export const guideList: Guide[] = [
     related: [
       { href: '/stores/honey', label: 'PayPal Honey' },
       { href: '/guides/best-cashback-portals-2026', label: 'US cashback portals compared' },
-      { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback sign-up bonuses work' }
+      { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback sign-up bonuses work' },
+      { href: '/guides/stacking-cashback-portal-credit-card-rewards', label: 'Stacking a cashback portal with card rewards' }
     ],
     outbound: [{ href: 'https://www.joinhoney.com/ref/nwpz6sw', label: 'Join PayPal Honey' }]
   },
@@ -649,7 +658,8 @@ export const guideList: Guide[] = [
   bankSignupBonusGuide,
   tremendousRedemptionGuide,
   chimeZelleDirectDepositGuide,
-  taxableReferralBonusesGuide
+  taxableReferralBonusesGuide,
+  stackingCashbackPortalGuide
 ]
 
 const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
@@ -662,7 +672,8 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'paypal-honey-referral-points',
     'how-cashback-signup-bonuses-work',
     'best-cashback-portals-2026',
-    'are-referral-bonuses-taxable'
+    'are-referral-bonuses-taxable',
+    'stacking-cashback-portal-credit-card-rewards'
   ],
   electronics: [
     'rakuten-in-store-cash-back',
@@ -677,7 +688,8 @@ const CATEGORY_GUIDE_SLUGS: Record<string, string[]> = {
     'does-zelle-count-as-direct-deposit-for-chime',
     'bank-account-sign-up-bonus',
     'how-cashback-signup-bonuses-work',
-    'are-referral-bonuses-taxable'
+    'are-referral-bonuses-taxable',
+    'stacking-cashback-portal-credit-card-rewards'
   ],
   'side-income': [
     'user-interviews-referral-bonus',
@@ -696,10 +708,22 @@ const STORE_GUIDE_SLUGS: Record<string, string[]> = {
     'rakuten-vs-topcashback',
     'how-cashback-signup-bonuses-work',
     'best-cashback-portals-2026',
-    'are-referral-bonuses-taxable'
+    'are-referral-bonuses-taxable',
+    'stacking-cashback-portal-credit-card-rewards'
   ],
-  topcashback: ['topcashback-referral-program', 'topcashback-missing-cashback-claim', 'rakuten-vs-topcashback', 'how-cashback-signup-bonuses-work'],
-  honey: ['paypal-honey-referral-points', 'best-cashback-portals-2026', 'how-cashback-signup-bonuses-work'],
+  topcashback: [
+    'topcashback-referral-program',
+    'topcashback-missing-cashback-claim',
+    'rakuten-vs-topcashback',
+    'how-cashback-signup-bonuses-work',
+    'stacking-cashback-portal-credit-card-rewards'
+  ],
+  honey: [
+    'paypal-honey-referral-points',
+    'best-cashback-portals-2026',
+    'how-cashback-signup-bonuses-work',
+    'stacking-cashback-portal-credit-card-rewards'
+  ],
   chime: [
     'chime-referral-requirements',
     'does-zelle-count-as-direct-deposit-for-chime',
