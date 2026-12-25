@@ -234,6 +234,7 @@ export const taxableReferralBonusesGuide: Guide = {
     { href: '/guides/bank-account-sign-up-bonus', label: 'Bank account sign-up bonus' },
     { href: '/guides/chime-referral-requirements', label: 'Chime referral requirements' },
     { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback sign-up bonuses work' },
+    { href: '/guides/stacking-cashback-portal-credit-card-rewards', label: 'Stacking a cashback portal with card rewards' },
     { href: '/guides/user-interviews-referral-bonus', label: 'User Interviews referral bonus' },
     { href: '/disclosures', label: 'Disclosures' }
   ],

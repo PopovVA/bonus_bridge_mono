@@ -391,6 +391,7 @@ export const topcashbackMissingCashbackGuide: Guide = {
     { href: '/guides/rakuten-vs-topcashback', label: 'Rakuten vs TopCashback' },
     { href: '/guides/how-cashback-signup-bonuses-work', label: 'How cashback sign-up bonuses work' },
     { href: '/guides/best-cashback-portals-2026', label: 'Best cashback portals in the US for 2026' },
+    { href: '/guides/stacking-cashback-portal-credit-card-rewards', label: 'Stacking a cashback portal with card rewards' },
     { href: '/categories/shopping', label: 'Shopping category' }
   ],
   outbound: [{ href: 'https://www.topcashback.com/ref/member344836925437', label: 'Join TopCashback' }]

@@ -16,6 +16,7 @@ describe('public sitemap paths', () => {
     expect(paths).toContain('/guides/respondent-referral-program')
     expect(paths).toContain('/guides/does-zelle-count-as-direct-deposit-for-chime')
     expect(paths).toContain('/guides/are-referral-bonuses-taxable')
+    expect(paths).toContain('/guides/stacking-cashback-portal-credit-card-rewards')
     expect(paths).not.toContain('/guides/topcashback-referral-requirements')
     expect(paths).toContain('/stores/user-interviews')
     expect(paths).toContain('/stores/respondent')
@@ -29,9 +30,12 @@ describe('public sitemap paths', () => {
   it('sets lastmod only when a guide, article, or store has a real date', () => {
     expect(lastModifiedForPath('/guides/rakuten-referral-bonus-how-it-works')).toBe('2026-11-13T18:00:00.000Z')
     expect(lastModifiedForPath('/guides/rakuten-in-store-cash-back')).toBe('2026-12-01T18:00:00.000Z')
-    expect(lastModifiedForPath('/guides')).toBe('2026-12-22T18:00:00.000Z')
+    expect(lastModifiedForPath('/guides')).toBe('2026-12-25T18:00:00.000Z')
     expect(lastModifiedForPath('/guides/does-zelle-count-as-direct-deposit-for-chime')).toBe('2026-12-18T18:00:00.000Z')
     expect(lastModifiedForPath('/guides/are-referral-bonuses-taxable')).toBe('2026-12-22T18:00:00.000Z')
+    expect(lastModifiedForPath('/guides/stacking-cashback-portal-credit-card-rewards')).toBe(
+      '2026-12-25T18:00:00.000Z'
+    )
     expect(lastModifiedForPath('/guides/user-interviews-referral-bonus')).toBe('2026-12-11T18:00:00.000Z')
     expect(lastModifiedForPath('/guides/respondent-referral-program')).toBe('2026-12-15T18:00:00.000Z')
     expect(lastModifiedForPath('/guides/missing')).toBeUndefined()
@@ -43,6 +47,6 @@ describe('public sitemap paths', () => {
     expect(lastModifiedForPath('/stores/chime')).toBe('2026-11-09T12:00:00.000Z')
     expect(lastModifiedForPath('/stores/uber')).toBeUndefined()
     expect(lastModifiedForPath('/privacy-policy')).toBeUndefined()
-    expect(lastModifiedForPath('/promos')).toBe('2026-12-21T12:00:00.000Z')
+    expect(lastModifiedForPath('/promos')).toBe('2026-12-24T12:00:00.000Z')
   })
 })

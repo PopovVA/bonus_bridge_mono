@@ -17,6 +17,7 @@ describe('llms.txt', () => {
     expect(text).toContain('https://bonusbridge.io/guides/respondent-referral-program')
     expect(text).toContain('https://bonusbridge.io/guides/does-zelle-count-as-direct-deposit-for-chime')
     expect(text).toContain('https://bonusbridge.io/guides/are-referral-bonuses-taxable')
+    expect(text).toContain('https://bonusbridge.io/guides/stacking-cashback-portal-credit-card-rewards')
     expect(text).toContain('https://bonusbridge.io/stores/user-interviews')
     expect(text).toContain('https://bonusbridge.io/stores/respondent')
     expect(text).toContain('https://bonusbridge.io/llms-full.txt')
