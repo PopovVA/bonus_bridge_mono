@@ -154,5 +154,19 @@
     "source": "PlayStation Store email and PlayStation Blog",
     "checkedAt": "2026-12-24",
     "category": "gaming"
+  },
+  {
+    "id": "crocs-end-of-season-clearance-jan-2027",
+    "store": "Crocs",
+    "storeSlug": null,
+    "title": "End of season clearance, up to 50% off must have styles",
+    "code": null,
+    "description": "Crocs lists up to 50% off must have styles in its end of season clearance sale. The discount is applied in the cart, and no code is needed.",
+    "terms": "Online at Crocs.com, select styles, while supplies last. Cannot be combined with other offers. Ends Jan 4, 2027, 11:59 pm MT.",
+    "url": "https://www.crocs.com/c/sale",
+    "expiresAt": "2027-01-04T23:59:00-07:00",
+    "source": "brand newsletter and crocs.com sale page",
+    "checkedAt": "2026-12-26",
+    "category": "shopping"
   }
 ]
